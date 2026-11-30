@@ -1,5 +1,32 @@
 # Learning Log
 
+## 30 november 2026 | Sprint 2
+
+### HTML Formulieren
+
+<img src="./readme-images/slechtformulier.png" width="200" alt="Het slechte formulier toegevoegd en ingevuld.">
+<p>Stap 1: Het slechte formulier toegevoegd aan mijn website en ingevuld.</p>
+
+<img src="./readme-images/slechtformuliergestuurd.png" width="200" alt="Bevestigingsscherm na het versturen van de mail.">
+<p>Stap 2: De mail is correct verstuurd.</p>
+
+<img src="./readme-images/aangekomenmail.png" width="100" alt="Bevestigingsscherm na het versturen van de mail.">
+<p>Stap 3: Mijn eigen verstuurde mail die ik heb ontvangen in mijn mail.</p>
+
+### Welingelichte Cookie Consent
+
+<img src="./readme-images/welingelichtecookieconsent.png" width="200" alt="Drie verschillende cookiemeldingen onderzoeken.">
+
+### Checkout
+
+1. **Wat zijn HTML landmark role elements?**
+
+2. **Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
+   H1, H2, H3, H4, H5 en H6. Het is een rankschrikking van belangrijke tekst (H1), naar minder belangrijk (H2, H3, H4, H5 en H6).
+
+3. **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
+   Ik probeer zelf altijd de niet noodzakelijke cookies te weigeren, maar soms uit automatische accepteer ik ze perongeluk.
+
 ## 27 november 2026 | Sprint 1
 
 ### Ckeckout

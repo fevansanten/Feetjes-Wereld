@@ -599,5 +599,56 @@ main {
   background-image: radial-gradient(circle, var(--red) 30%, white 30%);
 }
 /**************************
-* MARK: Section ...
+* MARK: Form
 **************************/
+
+form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: deeppink;
+}
+
+input,
+textarea {
+  font: inherit;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  background: rgb(87, 124, 199);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 1em 1em 0;
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid rgb(116, 232, 143);
+  outline-offset: 0.2em;
+}

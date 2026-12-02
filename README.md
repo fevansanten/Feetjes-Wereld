@@ -1,6 +1,40 @@
 # Learning Log
 
+## 2 december 2026 | Sprint 2
+
+### Dark Pattern Herontwerp
+
+<img src="./readme-images/wireflow1.png" width="200" alt="Wireflow schets over dark-patterns.">
+<img src="./readme-images/wireflow2.png" width="200" alt="Wireflow schets over dark-patterns.">
+<img src="./readme-images/wireflow3.png" width="200" alt="Wireflow schets verbeterd">
+
+### Opdracht: ns en plan een reis
+
+<img src="./readme-images/navigatie1.png" width="200" alt="NS reis plannen stap 1: Locatie kiezen">
+<img src="./readme-images/navigatie2.png" width="200" alt="NS reis plannen stap 2: Datum selecteren">
+<img src="./readme-images/navigatie3.png" width="200" alt="NS reis plannen stap 3: Vertrek tijd kiezen">
+
+### Checkout
+
+1. Wat is een wireflow en wat heb je er aan?
+   Een Wireframe is een schematische tekening van een pagina.
+   Met een Wireframe kun je schetsen hoe een pagina er uit kan komen te zien, wat belangrijk is, welke onderdelen waar komen te staan, wat in de viewport staat en wat de interactieve elementen zijn. (Bron: DLO)
+
+2. Wat zijn dark UX patterns? Geef drie voorbeelden...
+   Een UX pattern is een bewezen standaardoplossing voor een veelvoorkomend ontwerpprobleem in een app of website. Bron: (https://www.youtube.com/watch?v=HyIovj5TFP4)
+
+Voorbeelden:
+
+1. Card layout: Groepeert informatie in losse kaarten met tekst, beeld en een actie, wat goed werkt op mobiel en desktop
+2. Accordeon: Klapbare blokken die informatie verbergen totdat je erop klikt, zodat het scherm rustig blijft.
+3. Breadcrumbs: Laat zien waar je bent in de structuur van een website en maakt terugnavigeren makkelijk.
+   Bron: (https://www.youtube.com/watch?v=8_fgzJvgYX0)
+
+## 1 december 2026 | Sprint 2
+
 ## 30 november 2026 | Sprint 2
+
+### Practicum Formulieren
 
 ### HTML Formulieren
 
@@ -20,6 +54,7 @@
 ### Checkout
 
 1. **Wat zijn HTML landmark role elements?**
+   Dit zijn semantische HTML-tags die de hoofdonderdelen van een webpagina structureren.
 
 2. **Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
    H1, H2, H3, H4, H5 en H6. Het is een rankschrikking van belangrijke tekst (H1), naar minder belangrijk (H2, H3, H4, H5 en H6).

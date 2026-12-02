@@ -14,6 +14,10 @@
 <img src="./readme-images/navigatie2.png" width="200" alt="NS reis plannen stap 2: Datum selecteren">
 <img src="./readme-images/navigatie3.png" width="200" alt="NS reis plannen stap 3: Vertrek tijd kiezen">
 
+### Spiekbrief
+
+<img src="./readme-images/spiekbriefje.png" width="200" alt="">
+
 ### Checkout
 
 1. Wat is een wireflow en wat heb je er aan?
@@ -33,8 +37,6 @@ Voorbeelden:
 ## 1 december 2026 | Sprint 2
 
 ## 30 november 2026 | Sprint 2
-
-### Practicum Formulieren
 
 ### HTML Formulieren
 
@@ -61,6 +63,24 @@ Voorbeelden:
 
 3. **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
    Ik probeer zelf altijd de niet noodzakelijke cookies te weigeren, maar soms uit automatische accepteer ik ze perongeluk.
+
+### Practicum Formulieren
+
+<img src="./readme-images/slechtformulieren1.png" width="200" alt="Het slechte voorbeeld van web3forms">
+<img src="./readme-images/slechtformulieren2.png" width="200" alt="Het slechte voorbeeld van web3forms">
+
+### Stap 1: De HTML
+
+<img src="./readme-images/htmlformulier1.png" width="200" alt="Standaard formulier in HTML zetten stap 1">
+<img src="./readme-images/htmlformulier3.png" width="200" alt="Standaard formulier in HTML zetten stap 2">
+
+### Stap 2: Formulieren vormgeven
+
+<img src="./readme-images/formulierenvormgeven.png" width="200" alt="Stap 1: de dingen op hun plek">
+<img src="./readme-images/formulierenvormgeven2.png" width="200" alt="Stap 2: de dingen op hun plek">
+<img src="./readme-images/formulierenvormgeven3.png" width="200" alt="Stap 3: de dingen op hun plek">
+
+### Stap 3: de states van een formulier
 
 ## 27 november 2026 | Sprint 1
 

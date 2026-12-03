@@ -2,11 +2,35 @@
 
 ## 2 december 2026 | Sprint 2
 
+### Practicum Responsive grid
+
+#### Oefening 1: header nav main aside footer
+
+<img src="./readme-images/responsivelay-out1.png" width="200" alt="Grid met één kolom">
+<img src="./readme-images/responsivelay-out2.png" width="200" alt="Grid met drie kolommen">
+<img src="./readme-images/responsivelay-out3.png" width="200" alt="Grid met drie kolommen">
+<img src="./readme-images/responsivelay-out4.png" width="200" alt="Grid met vier kolommen en een verticale header">
+
+#### Oefening 2: vier images in een grid
+
+<img src="./readme-images/gridtemplateareas1.png" width="200" alt="Vier afbeeldingen onder elkaar">
+<img src="./readme-images/gridtemplateareas2.png" width="200" alt="Afbeeldingen in twee kolommen">
+<img src="./readme-images/gridtemplateareas3.png" width="200" alt="Afbeeldingen in drie kolommen">
+<img src="./readme-images/gridtemplateareas4.png" width="200" alt="Afbeeldingen in zes kolommen">
+<p>Met grid-template-areas en media queries een responsive lay-out gemaakt. Afhankelijk van de schermbreedte verandert de indeling van één naar vier kolommen.</p>
+
+#### Oefening 3: een card met een boa
+
+<img src="./readme-images/cardmeteenboa1.png" width="200" alt="Card met de afbeelding boven de tekst">
+<img src="./readme-images/cardmeteenboa2.png" width="200" alt="Card met de afbeelding naast de tekst">
+<p>Heb vier afbeeldingen in een grid geplaatst. Met behulp van media queries verandert de indeling van de afbeeldingen wanneer het scherm breder wordt.</p>
+
 ### Dark Pattern Herontwerp
 
 <img src="./readme-images/wireflow1.png" width="200" alt="Wireflow schets over dark-patterns.">
 <img src="./readme-images/wireflow2.png" width="200" alt="Wireflow schets over dark-patterns.">
 <img src="./readme-images/wireflow3.png" width="200" alt="Wireflow schets verbeterd">
+<p>Een responsive card gemaakt met grid-template-areas. Op een klein scherm staat de afbeelding boven de tekst en op een groter scherm naast de tekst.</p>
 
 ### Opdracht: ns en plan een reis
 
@@ -73,14 +97,21 @@ Voorbeelden:
 
 <img src="./readme-images/htmlformulier1.png" width="200" alt="Standaard formulier in HTML zetten stap 1">
 <img src="./readme-images/htmlformulier3.png" width="200" alt="Standaard formulier in HTML zetten stap 2">
+<p>Ik heb met HTML een formulier gemaakt waarin de bezoeker een naam, e-mailadres en bericht kan invullen. Daarnaast heb ik checkboxes en een verzendknop toegevoegd.</p>
 
 ### Stap 2: Formulieren vormgeven
 
 <img src="./readme-images/formulierenvormgeven.png" width="200" alt="Stap 1: de dingen op hun plek">
 <img src="./readme-images/formulierenvormgeven2.png" width="200" alt="Stap 2: de dingen op hun plek">
 <img src="./readme-images/formulierenvormgeven3.png" width="200" alt="Stap 3: de dingen op hun plek">
+<p>Ik heb het formulier met CSS vormgegeven door onder andere de kleuren, witruimte, borders en typografie aan te passen. Ook heb ik met grid en flex de onderdelen netjes uitgelijnd.</p>
 
 ### Stap 3: de states van een formulier
+
+<img src="./readme-images/statesvaneenformulier2.png" width="200" alt="Formulier met een actief invoerveld in de focus-state">
+<img src="./readme-images/statesvaneenformulier3.png" width="200" alt="Formulier met een actief invoerveld in de focus-state">
+<img src="./readme-images/statesvaneenformulier4.png" width="200" alt="Volledig ingevuld formulier in de valid-state">
+<p>Ik heb het formulier interactiever gemaakt door de focus-, hover- en valid-states vorm te geven. Hierdoor verandert de vormgeving wanneer de bezoeker met het formulier interacteert of de velden correct invult.</p>
 
 ## 27 november 2026 | Sprint 1
 

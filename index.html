@@ -81,31 +81,39 @@
       <form>
         <fieldset>
           <legend>Jouw berichtje</legend>
-          <label
-            >Email
-            <input type="email" name="mail" />
+
+          <label>
+            Naam
+            <input type="text" name="naam" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="mail" required />
+          </label>
+
+          <label>
+            Berichtje
+            <textarea name="bericht" required></textarea>
           </label>
         </fieldset>
 
         <fieldset>
           <legend>Even checken</legend>
+
           <label>
-            Berichtje
-            <textarea name="bericht"></textarea>
+            <input type="checkbox" name="akkoord" required />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
           </label>
 
           <label>
-            <input type="checkbox" /> Ik ga er mee akkoord dat je al mijn
-            gegevens deelt met wie je ook maar wil voor welke prijs dan ook,
-            voor altijd.
+            <input type="checkbox" name="gelezen" checked required />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
           </label>
-          <label>
-            <input type="checkbox" checked /> Ik heb datgene wat hierboven staat
-            bij volle bewustzijn gelezen.
-          </label>
-
-          <button>Versturen</button>
         </fieldset>
+
+        <button type="submit">Versturen</button>
       </form>
     </footer>
   </body>

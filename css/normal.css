@@ -38,6 +38,10 @@
   --navy: navy;
   --cyan: cyan;
   --limegreen: limegreen;
+  --bg-invalid: rgb(87, 124, 199);
+  --bg-valid: lightgreen;
+  --highlight-invalid: deeppink;
+  --highlight-valid: rgb(116, 232, 143);
 
   color-scheme: light dark;
   --background: light-dark(#b8ddf2, #4b3c57);
@@ -608,33 +612,32 @@ form {
 
 label {
   display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
 }
 
 label:has(input[type="checkbox"]) {
   display: flex;
+  align-items: baseline;
 }
 
 textarea {
   field-sizing: content;
   min-height: 10lh;
   padding: 1em;
-  caret-color: deeppink;
+  caret-color: var(--highlight-invalid);
 }
 
 input,
 textarea {
   font: inherit;
+  border: 1px solid var(--highlight-invalid);
 }
 
 fieldset {
   border: none;
   padding: 1em;
-}
-
-fieldset {
-  border: none;
-  padding: 1em;
-  background: rgb(87, 124, 199);
+  background: var(--bg-invalid);
   margin-block-end: 1em;
 }
 
@@ -649,6 +652,41 @@ legend {
 input:focus,
 textarea:focus,
 button:focus {
-  outline: 0.2em solid rgb(116, 232, 143);
+  outline: 0.2em solid var(--highlight-invalid);
   outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
+
+form button {
+  font: inherit;
+  padding: 0.75em 1.5em;
+  border: none;
+  border-radius: 0.5em;
+  background: var(--bg-invalid);
+}
+
+form button:hover {
+  background: var(--bg-valid);
+}
+
+form:valid button {
+  background: var(--highlight-valid);
 }

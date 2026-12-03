@@ -6,8 +6,13 @@
 
 #### Inspiratie
 
+<img src="./readme-images/snelleschetscube-3.png" width="200" alt="Snelle schets van een 3d kamer.">
+
 <img src="./readme-images/kamerinspiratie1.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
 <img src="./readme-images/kamerinspiratie2.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
+
+<p>Op CSS 3D Lab kwam ik een interactieve 3D-kamer tegen die ik graag in mijn eigen website zou willen verwerken. Met behulp van ChatGPT heb ik een voorbeeld laten maken om te kijken hoe mijn idee eruit zou kunnen zien.
+(Bron: https://css3dlab.edgarasneverdauskas.com/models/room/)</p>
 
 #### 3D-box bouwen
 
@@ -17,6 +22,8 @@
 <img src="./readme-images/kamer3d4.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 4">
 <img src="./readme-images/kamer3d5.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Juiste diepte">
 <img src="./readme-images/kamer3d6.png" width="200" alt="Eindresultaat van de 3D-kamer">
+<p>Omdat ik de gegenereerde code nog niet goed begreep, ben ik met behulp van de tutorial van DeSandro zelf stap voor stap een 3D-box gaan bouwen. Hierbij heb ik geëxperimenteerd met de verschillende wanden, het perspectief, de diepte en het roteren van de kamer.
+(Bron: https://3dtransforms.desandro.com/cube)</p>
 
 ## 2 december 2026 | Sprint 2
 
@@ -28,6 +35,7 @@
 <img src="./readme-images/responsivelay-out2.png" width="200" alt="Grid met drie kolommen">
 <img src="./readme-images/responsivelay-out3.png" width="200" alt="Grid met drie kolommen">
 <img src="./readme-images/responsivelay-out4.png" width="200" alt="Grid met vier kolommen en een verticale header">
+<p>Met grid-template-areas en media queries een responsive lay-out gemaakt. Afhankelijk van de schermbreedte verandert de indeling van één naar vier kolommen.</p>
 
 #### Oefening 2: vier images in een grid
 
@@ -35,20 +43,19 @@
 <img src="./readme-images/gridtemplateareas2.png" width="200" alt="Afbeeldingen in twee kolommen">
 <img src="./readme-images/gridtemplateareas3.png" width="200" alt="Afbeeldingen in drie kolommen">
 <img src="./readme-images/gridtemplateareas4.png" width="200" alt="Afbeeldingen in zes kolommen">
-<p>Met grid-template-areas en media queries een responsive lay-out gemaakt. Afhankelijk van de schermbreedte verandert de indeling van één naar vier kolommen.</p>
+<p>Heb vier afbeeldingen in een grid geplaatst. Met behulp van media queries verandert de indeling van de afbeeldingen wanneer het scherm breder wordt.</p>
 
 #### Oefening 3: een card met een boa
 
 <img src="./readme-images/cardmeteenboa1.png" width="200" alt="Card met de afbeelding boven de tekst">
 <img src="./readme-images/cardmeteenboa2.png" width="200" alt="Card met de afbeelding naast de tekst">
-<p>Heb vier afbeeldingen in een grid geplaatst. Met behulp van media queries verandert de indeling van de afbeeldingen wanneer het scherm breder wordt.</p>
+<p>Een responsive card gemaakt met grid-template-areas. Op een klein scherm staat de afbeelding boven de tekst en op een groter scherm naast de tekst.</p>
 
 ### Dark Pattern Herontwerp
 
 <img src="./readme-images/wireflow1.png" width="200" alt="Wireflow schets over dark-patterns.">
 <img src="./readme-images/wireflow2.png" width="200" alt="Wireflow schets over dark-patterns.">
 <img src="./readme-images/wireflow3.png" width="200" alt="Wireflow schets verbeterd">
-<p>Een responsive card gemaakt met grid-template-areas. Op een klein scherm staat de afbeelding boven de tekst en op een groter scherm naast de tekst.</p>
 
 ### Opdracht: ns en plan een reis
 

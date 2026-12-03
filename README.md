@@ -60,6 +60,31 @@ Voorbeelden:
 
 ## 1 december 2026 | Sprint 2
 
+### Practicum Formulieren
+
+<img src="./readme-images/slechtformulieren1.png" width="200" alt="Het slechte voorbeeld van web3forms">
+<img src="./readme-images/slechtformulieren2.png" width="200" alt="Het slechte voorbeeld van web3forms">
+
+### Stap 1: De HTML
+
+<img src="./readme-images/htmlformulier1.png" width="200" alt="Standaard formulier in HTML zetten stap 1">
+<img src="./readme-images/htmlformulier3.png" width="200" alt="Standaard formulier in HTML zetten stap 2">
+<p>Ik heb met HTML een formulier gemaakt waarin de bezoeker een naam, e-mailadres en bericht kan invullen. Daarnaast heb ik checkboxes en een verzendknop toegevoegd.</p>
+
+### Stap 2: Formulieren vormgeven
+
+<img src="./readme-images/formulierenvormgeven.png" width="200" alt="Stap 1: de dingen op hun plek">
+<img src="./readme-images/formulierenvormgeven2.png" width="200" alt="Stap 2: de dingen op hun plek">
+<img src="./readme-images/formulierenvormgeven3.png" width="200" alt="Stap 3: de dingen op hun plek">
+<p>Ik heb het formulier met CSS vormgegeven door onder andere de kleuren, witruimte, borders en typografie aan te passen. Ook heb ik met grid en flex de onderdelen netjes uitgelijnd.</p>
+
+### Stap 3: de states van een formulier
+
+<img src="./readme-images/statesvaneenformulier2.png" width="200" alt="Formulier met een actief invoerveld in de focus-state">
+<img src="./readme-images/statesvaneenformulier3.png" width="200" alt="Formulier met een actief invoerveld in de focus-state">
+<img src="./readme-images/statesvaneenformulier4.png" width="200" alt="Volledig ingevuld formulier in de valid-state">
+<p>Ik heb het formulier interactiever gemaakt door de focus-, hover- en valid-states vorm te geven. Hierdoor verandert de vormgeving wanneer de bezoeker met het formulier interacteert of de velden correct invult.</p>
+
 ## 30 november 2026 | Sprint 2
 
 ### HTML Formulieren
@@ -88,40 +113,7 @@ Voorbeelden:
 3. **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
    Ik probeer zelf altijd de niet noodzakelijke cookies te weigeren, maar soms uit automatische accepteer ik ze perongeluk.
 
-### Practicum Formulieren
-
-<img src="./readme-images/slechtformulieren1.png" width="200" alt="Het slechte voorbeeld van web3forms">
-<img src="./readme-images/slechtformulieren2.png" width="200" alt="Het slechte voorbeeld van web3forms">
-
-### Stap 1: De HTML
-
-<img src="./readme-images/htmlformulier1.png" width="200" alt="Standaard formulier in HTML zetten stap 1">
-<img src="./readme-images/htmlformulier3.png" width="200" alt="Standaard formulier in HTML zetten stap 2">
-<p>Ik heb met HTML een formulier gemaakt waarin de bezoeker een naam, e-mailadres en bericht kan invullen. Daarnaast heb ik checkboxes en een verzendknop toegevoegd.</p>
-
-### Stap 2: Formulieren vormgeven
-
-<img src="./readme-images/formulierenvormgeven.png" width="200" alt="Stap 1: de dingen op hun plek">
-<img src="./readme-images/formulierenvormgeven2.png" width="200" alt="Stap 2: de dingen op hun plek">
-<img src="./readme-images/formulierenvormgeven3.png" width="200" alt="Stap 3: de dingen op hun plek">
-<p>Ik heb het formulier met CSS vormgegeven door onder andere de kleuren, witruimte, borders en typografie aan te passen. Ook heb ik met grid en flex de onderdelen netjes uitgelijnd.</p>
-
-### Stap 3: de states van een formulier
-
-<img src="./readme-images/statesvaneenformulier2.png" width="200" alt="Formulier met een actief invoerveld in de focus-state">
-<img src="./readme-images/statesvaneenformulier3.png" width="200" alt="Formulier met een actief invoerveld in de focus-state">
-<img src="./readme-images/statesvaneenformulier4.png" width="200" alt="Volledig ingevuld formulier in de valid-state">
-<p>Ik heb het formulier interactiever gemaakt door de focus-, hover- en valid-states vorm te geven. Hierdoor verandert de vormgeving wanneer de bezoeker met het formulier interacteert of de velden correct invult.</p>
-
 ## 27 november 2026 | Sprint 1
-
-### Ckeckout
-
-<p>Stappen:
-
-- Verdiepen: popover HTML global attribute
-- Verdiepen: CSS Shapes using corner-shape
-- Readme bijwerken zodat alles gedocumenteerd is voor het begin van sprint 2
 
 ### Rankschrikken van schetsen
 
@@ -145,6 +137,14 @@ Dont’s:
 <img src="./readme-images/retrospect1.png" width="200" alt="Het rankschrikken van schetsen.">
 <img src="./readme-images/retrospect2.png" width="200" alt="Het rankschrikken van schetsen.">
 <img src="./readme-images/smoothsailing.png" width="200" alt="Het rankschrikken van schetsen.">
+
+### Ckeckout
+
+<p>Stappen:
+
+- Verdiepen: popover HTML global attribute
+- Verdiepen: CSS Shapes using corner-shape
+- Readme bijwerken zodat alles gedocumenteerd is voor het begin van sprint 2
 
 ### Feedback Sprint 1
 

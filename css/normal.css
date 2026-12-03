@@ -148,13 +148,14 @@ header {
 
 .theme {
   display: flex;
-  justify-content: flex-end; /* Plaatst de elementen rechts */
+  justify-content: flex-end; /* plaatst de elementen rechts */
+  width: fit-content; /* maakt de container niet breder dan de inhoud */
+  margin-left: auto; /* schuift de container naar rechts */
   gap: 0.5em;
   border: none;
   background: transparent;
   padding: 0;
-  margin: 0;
-  font-size: clamp(0.6em, 1.5vw, 0.9em);
+  font-size: clamp(0.7em, 1.2vw, 0.85em);
 }
 
 .theme legend {
@@ -671,10 +672,10 @@ form fieldset {
   margin-block-end: 1em;
 }
 
-legend {
+form legend {
   background: inherit;
   width: 100%;
-  margin: 0;
+  margin: 0 -1em;
   padding: 1em;
   font-weight: bold;
 }
@@ -719,4 +720,57 @@ form button:hover {
 
 form:valid button {
   background: var(--highlight-valid);
+}
+
+/**************************
+* MARK: 3D-kamer
+**************************/
+
+#wandelkamer {
+  width: 400px;
+  height: 400px;
+  margin: 100px auto;
+  perspective: 600px;
+  border: none;
+  padding: 0;
+}
+
+.kamer {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transform-origin: center center 200px;
+}
+
+.wand {
+  position: absolute;
+  width: 100.5%;
+  height: 100.5%;
+}
+
+.achterwand {
+  background-color: pink;
+  transform: rotateY(180deg) translateZ(200px);
+}
+
+.linkerwand {
+  /* De wand wordt een kwartslag gedraaid en naar links verplaatst */
+  background-color: lightblue;
+  transform: rotateY(-90deg) translateZ(200px);
+}
+
+.rechterwand {
+  background-color: lightgreen;
+  transform: rotateY(90deg) translateZ(200px);
+}
+
+.plafond {
+  background-color: lightyellow;
+  transform: rotateX(90deg) translateZ(200px);
+}
+
+.vloer {
+  background-color: plum;
+  transform: rotateX(-90deg) translateZ(200px);
 }

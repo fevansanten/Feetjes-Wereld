@@ -1,5 +1,23 @@
 # Learning Log
 
+## 3 december 2026 | Sprint 2
+
+### 3D-box in mijn website
+
+#### Inspiratie
+
+<img src="./readme-images/kamerinspiratie1.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
+<img src="./readme-images/kamerinspiratie2.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
+
+#### 3D-box bouwen
+
+<img src="./readme-images/kamer3d1.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 1">
+<img src="./readme-images/kamer3d2.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 2">
+<img src="./readme-images/kamer3d3.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 3">
+<img src="./readme-images/kamer3d4.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 4">
+<img src="./readme-images/kamer3d5.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Juiste diepte">
+<img src="./readme-images/kamer3d6.png" width="200" alt="Eindresultaat van de 3D-kamer">
+
 ## 2 december 2026 | Sprint 2
 
 ### Practicum Responsive grid

@@ -1,5 +1,5 @@
-/* MARK: visually-hidden
-Following https://www.a11yproject.com/posts/how-to-hide-content/ */
+/* MARK: Utility classes
+Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
 .visually-hidden {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
@@ -8,6 +8,10 @@ Following https://www.a11yproject.com/posts/how-to-hide-content/ */
   position: absolute;
   white-space: nowrap;
   width: 1px;
+}
+
+.noscroll {
+  overflow: hidden;
 }
 
 /**************************

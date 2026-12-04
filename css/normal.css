@@ -1,3 +1,15 @@
+/* MARK: visually-hidden
+Following https://www.a11yproject.com/posts/how-to-hide-content/ */
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
 /**************************
 * MARK: Fonts
 **************************/
@@ -797,7 +809,7 @@ form:valid button {
 /**************************
 * MARK: Boekkamer
 **************************/
-#boekkamer .achterwand {
+#boekkamer.achterwand {
   transform: translateZ(-200px);
 }
 
@@ -807,13 +819,46 @@ form:valid button {
   left: 50%;
   width: 120px;
   height: 165px;
-  background: #fff;
+  background: white;
   box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
-  transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%) rotate(10deg);
   transition: transform 0.5s;
   z-index: 1;
 }
 
 .book:hover {
-  transform: translate(-50%, -50%) translateY(-20px);
+  transform: translate(-50%, -50%) rotate(10deg) translateY(-20px);
+}
+
+.book::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -20px;
+  width: 20px;
+  height: 100%;
+  background: darkblue;
+  transform: skewY(-45deg);
+  transform-origin: right top;
+}
+
+.book::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: rgb(226, 216, 216);
+  transform: skewX(-45deg);
+  transform-origin: left top;
+}
+
+.book .cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: deeppink;
 }

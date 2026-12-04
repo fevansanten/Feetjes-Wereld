@@ -1,5 +1,7 @@
 # Learning Log
 
+## 4 december 2026 | Sprint 2
+
 ## 3 december 2026 | Sprint 2
 
 ### 3D-box in mijn website

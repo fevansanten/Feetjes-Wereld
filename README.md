@@ -2,6 +2,22 @@
 
 ## 4 december 2026 | Sprint 2
 
+###
+
+### Perspective box
+
+<img src="./readme-images/perspectivebox.png" width="200" alt="">
+<img src="./readme-images/perspectiveboxgrote1.png" width="200" alt="">
+<img src="./readme-images/perspectivebox2.png" width="200" alt="">
+<img src="./readme-images/perspectivebox3.png" width="200" alt="">
+
+### HTML valideren
+
+<img src="./readme-images/w3cvalidatie1.png" width="200" alt="W3C validatie check met de Gitub link van mijn website.">
+<img src="./readme-images/w3cvalidatie2.png" width="200" alt="W3C validatie meldingen">
+<img src="./readme-images/w3cvalidatie3.png" width="200" alt="Oplossing voor de Warning melding over de section class.">
+<img src="./readme-images/w3cvalidatie4.png" width="200" alt="Oplossing toegepast in mijn CSS.">
+
 ## 3 december 2026 | Sprint 2
 
 ### 3D-box in mijn website
@@ -26,6 +42,12 @@
 <img src="./readme-images/kamer3d6.png" width="200" alt="Eindresultaat van de 3D-kamer">
 <p>Omdat ik de gegenereerde code nog niet goed begreep, ben ik met behulp van de tutorial van DeSandro zelf stap voor stap een 3D-box gaan bouwen. Hierbij heb ik geëxperimenteerd met de verschillende wanden, het perspectief, de diepte en het roteren van de kamer.
 (Bron: https://3dtransforms.desandro.com/cube)</p>
+
+### Button Light & dark mode
+
+<img src="./readme-images/buttonverwerkt.png" width="200" alt="Knop toevoegen voor de light en dark mode.">
+<img src="./readme-images/lightdarkknop1.png" width="200" alt="knoppen toegevoegd, zonder styling.">
+<img src="./readme-images/lightdarkknop2.png" width="200" alt="Eindresultaat van de knoppen.">
 
 ## 2 december 2026 | Sprint 2
 

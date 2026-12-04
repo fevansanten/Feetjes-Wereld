@@ -2,21 +2,43 @@
 
 ## 4 december 2026 | Sprint 2
 
-###
+### HTML valideren
+
+<img src="./readme-images/w3cvalidatie1.png" width="200" alt="W3C validatie check met de Gitub link van mijn website."><img src="./readme-images/w3cvalidatie2.png" width="200" alt="W3C validatie meldingen"><img src="./readme-images/w3cvalidatie3.png" width="200" alt="Oplossing voor de Warning melding over de section class."><img src="./readme-images/w3cvalidatie4.png" width="200" alt="Oplossing toegepast in mijn CSS.">
 
 ### Perspective box
 
-<img src="./readme-images/perspectivebox.png" width="200" alt="">
-<img src="./readme-images/perspectiveboxgrote1.png" width="200" alt="">
-<img src="./readme-images/perspectivebox2.png" width="200" alt="">
-<img src="./readme-images/perspectivebox3.png" width="200" alt="">
+<img src="./readme-images/perspectivebox.png" width="200" alt="Experimenteren met een box in CSS."><img src="./readme-images/perspectiveboxgrote1.png" width="200" alt="Experimenteren met een box in CSS."><img src="./readme-images/perspectivebox2.png" width="200" alt="Experimenteren met een box in CSS."><img src="./readme-images/perspectivebox3.png" width="200" alt="Experimenteren met een box in CSS.">
 
-### HTML valideren
+### Checkout
 
-<img src="./readme-images/w3cvalidatie1.png" width="200" alt="W3C validatie check met de Gitub link van mijn website.">
-<img src="./readme-images/w3cvalidatie2.png" width="200" alt="W3C validatie meldingen">
-<img src="./readme-images/w3cvalidatie3.png" width="200" alt="Oplossing voor de Warning melding over de section class.">
-<img src="./readme-images/w3cvalidatie4.png" width="200" alt="Oplossing toegepast in mijn CSS.">
+**Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?**
+HTML validatie toets jouw HTML aan de living standard van de WHATWG. Dit is belangrijk omdat je geen enkel signaal dat jouw HTML markup klopt Het probleem daarmee is dat het herstelgedrag niet jouw bedoelde structuur oplevert, maar de structuur die de parser ervan maakt.
+Ik heb dit uitgevoerd door mij Github link van mijn website in validator.w3 te uploaden. Ik kreeg geen Error melding, 1 warning melding en 11 info meldingen.
+
+**Welke dingen vielen je op?**
+
+De HTML-validator liet duidelijk zien waar de problemen zich bevonden.
+
+**Welke feedback heb je ontvangen tijdens het gesprek met je docenten?**
+
+Feedback:
+
+1. Experimenteer met de heading maken in ramen
+2. Flat in perspectief zetten
+3. Typografie experimenteren, Ander lettertype
+4. Light en dark mode controleren
+5. /_ MARK: visually-hidden
+   Following https://www.a11yproject.com/posts/how-to-hide-content/ _/
+   .visually-hidden {
+   clip: rect(0 0 0 0);
+   clip-path: inset(50%);
+   height: 1px;
+   overflow: hidden;
+   position: absolute;
+   white-space: nowrap;
+   width: 1px;
+   } **= de oplossing voor het section element die wordt geadviseert om naar div te veranderen.**
 
 ## 3 december 2026 | Sprint 2
 
@@ -24,22 +46,15 @@
 
 #### Inspiratie
 
-<img src="./readme-images/snelleschetscube3.png" width="200" alt="Snelle schets van een 3d kamer.">
-
-<img src="./readme-images/kamerinspiratie1.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
-<img src="./readme-images/kamerinspiratie2.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
+<img src="./readme-images/snelleschetscube3.png" width="200" alt="Snelle schets van een 3d kamer."><img src="./readme-images/kamerinspiratie1.png" width="200" alt="Inspiratie voor mijn 3D kamer idee"><img src="./readme-images/kamerinspiratie2.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
 
 <p>Op CSS 3D Lab kwam ik een interactieve 3D-kamer tegen die ik graag in mijn eigen website zou willen verwerken. Met behulp van ChatGPT heb ik een voorbeeld laten maken om te kijken hoe mijn idee eruit zou kunnen zien.
 (Bron: https://css3dlab.edgarasneverdauskas.com/models/room/)</p>
 
 #### 3D-box bouwen
 
-<img src="./readme-images/kamer3d1.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 1">
-<img src="./readme-images/kamer3d2.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 2">
-<img src="./readme-images/kamer3d3.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 3">
-<img src="./readme-images/kamer3d4.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 4">
-<img src="./readme-images/kamer3d5.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Juiste diepte">
-<img src="./readme-images/kamer3d6.png" width="200" alt="Eindresultaat van de 3D-kamer">
+<img src="./readme-images/kamer3d1.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 1"><img src="./readme-images/kamer3d2.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 2"><img src="./readme-images/kamer3d3.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 3"><img src="./readme-images/kamer3d4.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Vlak 4"><img src="./readme-images/kamer3d5.png" width="200" alt="3D-kamer met vijf gekleurde vlakken opgebouwd met CSS: Juiste diepte"><img src="./readme-images/kamer3d6.png" width="200" alt="Eindresultaat van de 3D-kamer">
+
 <p>Omdat ik de gegenereerde code nog niet goed begreep, ben ik met behulp van de tutorial van DeSandro zelf stap voor stap een 3D-box gaan bouwen. Hierbij heb ik geëxperimenteerd met de verschillende wanden, het perspectief, de diepte en het roteren van de kamer.
 (Bron: https://3dtransforms.desandro.com/cube)</p>
 

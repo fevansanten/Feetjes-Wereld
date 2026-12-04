@@ -726,13 +726,23 @@ form:valid button {
 * MARK: 3D-kamer
 **************************/
 
-#wandelkamer {
+/* Bronnen:
+   https://3dtransforms.desandro.com/perspective
+   https://developer.mozilla.org/en-US/docs/Web/CSS/transform-origin
+   https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate3d 
+   
+   De technieken met behulp van ChatGPT gecombineerd en de code gecontroleerd op fouten. */
+
+#wandelkamer,
+#boekkamer {
   width: 400px;
   height: 400px;
   margin: 100px auto;
-  perspective: 600px;
+  perspective: 300px;
+  perspective-origin: 25% 75%;
   border: none;
   padding: 0;
+  overflow: hidden;
 }
 
 .kamer {
@@ -741,12 +751,21 @@ form:valid button {
   position: relative;
   transform-style: preserve-3d;
   transform-origin: center center 200px;
+  transform: rotateY(0deg);
+  transition: transform 1s;
+}
+
+#wandelkamer:hover .kamer {
+  transform: translate3d(0, 0, 50px) /* beweegt de kamer naar voren */
+    rotateY(20deg) /* draait de kamer horizontaal */ rotateX(-10deg); /* draait de kamer verticaal */
 }
 
 .wand {
   position: absolute;
-  width: 100.5%;
-  height: 100.5%;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
 }
 
 .achterwand {
@@ -773,4 +792,28 @@ form:valid button {
 .vloer {
   background-color: plum;
   transform: rotateX(-90deg) translateZ(200px);
+}
+
+/**************************
+* MARK: Boekkamer
+**************************/
+#boekkamer .achterwand {
+  transform: translateZ(-200px);
+}
+
+.book {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 165px;
+  background: #fff;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+  transform: translate(-50%, -50%);
+  transition: transform 0.5s;
+  z-index: 1;
+}
+
+.book:hover {
+  transform: translate(-50%, -50%) translateY(-20px);
 }

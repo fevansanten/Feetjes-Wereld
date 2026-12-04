@@ -6,7 +6,7 @@
 
 #### Inspiratie
 
-<img src="./readme-images/snelleschetscube-3.png" width="200" alt="Snelle schets van een 3d kamer.">
+<img src="./readme-images/snelleschetscube3.png" width="200" alt="Snelle schets van een 3d kamer.">
 
 <img src="./readme-images/kamerinspiratie1.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
 <img src="./readme-images/kamerinspiratie2.png" width="200" alt="Inspiratie voor mijn 3D kamer idee">
@@ -31,10 +31,10 @@
 
 #### Oefening 1: header nav main aside footer
 
-<img src="./readme-images/responsivelay-out1.png" width="200" alt="Grid met één kolom">
-<img src="./readme-images/responsivelay-out2.png" width="200" alt="Grid met drie kolommen">
-<img src="./readme-images/responsivelay-out3.png" width="200" alt="Grid met drie kolommen">
-<img src="./readme-images/responsivelay-out4.png" width="200" alt="Grid met vier kolommen en een verticale header">
+<img src="./readme-images/responsivelayout1.png" width="200" alt="Grid met één kolom">
+<img src="./readme-images/responsivelayout2.png" width="200" alt="Grid met drie kolommen">
+<img src="./readme-images/responsivelayout3.png" width="200" alt="Grid met drie kolommen">
+<img src="./readme-images/responsivelayout4.png" width="200" alt="Grid met vier kolommen en een verticale header">
 <p>Met grid-template-areas en media queries een responsive lay-out gemaakt. Afhankelijk van de schermbreedte verandert de indeling van één naar vier kolommen.</p>
 
 #### Oefening 2: vier images in een grid
@@ -426,18 +426,18 @@ Ik zou het liefst verder willen met schets 2 en 3, waarbij je echt naar binnen k
 
 #### Opdracht 1: Light & Dark 101
 
-<img src="./readme-images/light&dark1.png" width="300" alt="presentatie pagina 12"><img src="./readme-images/light&dark2.png" width="300" alt="presentatie pagina 12"><img src="./readme-images/light&dark3.png" width="300" alt="presentatie pagina 12"><img src="./readme-images/light&dark4.png" width="300" alt="presentatie pagina 12">
+<img src="./readme-images/light-dark1.png" width="300" alt="presentatie pagina 12"><img src="./readme-images/light-dark2.png" width="300" alt="presentatie pagina 12"><img src="./readme-images/light-dark3.png" width="300" alt="presentatie pagina 12"><img src="./readme-images/light-dark4.png" width="300" alt="presentatie pagina 12">
 
 <p>Ik heb geoefend met CSS custom properties om kleuren vast te leggen en opnieuw te gebruiken. Met light-dark() heb ik een licht en donker thema gemaakt. Ook heb ik geleerd hoe je met color-scheme ervoor zorgt dat de website rekening houdt met de instellingen van de gebruiker.</p>
 
 #### Opdracht: Light en dark iconen
 
- <img src="./readme-images/light&dark5.png" width="300" alt="opdracht met de cupcake">
+ <img src="./readme-images/light-dark5.png" width="300" alt="opdracht met de cupcake">
 <p>Hier heb ik gewerkt met een cupcake-icoon dat verandert tussen light en dark mode. Ik heb geleerd hoe je met een CSS-filter de kleur van een icoon kunt omkeren, zodat het in beide thema's zichtbaar blijft.</p>
 
 #### Opdracht 3: Responsive afbeelding
 
-<img src="./readme-images/light&dark6.png" width="300" alt="hardloper licht"><img src="./readme-images/light&dark7.png" width="300" alt="hardloper donker">
+<img src="./readme-images/light-dark6.png" width="300" alt="hardloper licht"><img src="./readme-images/light-dark7.png" width="300" alt="hardloper donker">
 
 <p>Voor deze oefening heb ik gewerkt met afbeeldingen van hardlopers. Met het picture-element en source heb ik verschillende afbeeldingen toegevoegd voor lichte en donkere thema's en verschillende schermformaten. Hierdoor weet ik hoe je afbeeldingen automatisch kunt laten veranderen op basis van de instellingen en schermgrootte van de gebruiker.</p>
 
@@ -548,7 +548,7 @@ Vervolgens heb ik deze groter en vetgedrukt gemaakt en de dieproze kleur uit de 
 
 Hierna heb ik gecontroleerd of alle gevraagde eigenschappen in mijn CSS stonden en het resultaat vergeleken met het voorbeeld.</small>
 
-<img src="./readme-images/HWIVI - deep dive - css dive - oefening 1.png" width="200" alt="Vergelijken"> <small>Eindresultaat van de docent.</small>
+<img src="./readme-images/HWIVIdeepdivecssdiveoefening1.png" width="200" alt="Vergelijken"> <small>Eindresultaat van de docent.</small>
 
 <img src="./readme-images/cssoefening7.png" width="200" alt="Vergelijken"> <small>Eindresultaat van mijzelf.</small>
 
@@ -702,7 +702,7 @@ Voor deze opdracht heb ik gebruikgemaakt van Pinterest om inspiratie te verzamel
 
 ### Opdracht: Programma's installeren
 
-<img src="./readme-images/Onderzoekstuctuurlearninglog1.png" width="250" alt="Screenshot van de GitHub-documentatie over Markdown-koppen"> <img src="./readme-images/HTMLtabelonderzoek 2.png" width="250" alt="Screenshot van de uitleg over HTML-tabellen"> <img src="./readme-images/IMGonderzoek 2.png" width="250" alt="Screenshot van de uitleg over het HTML-element img en de attributen src, width en alt"> <img src="./readme-images/Fotostuctuuronderzoek 2.png" width="250" alt="Screenshot van onderzoek naar het structureren van afbeeldingen in een README">
+<img src="./readme-images/onderzoekstuctuurlearninglog1.png" width="250" alt="Screenshot van de GitHub-documentatie over Markdown-koppen"> <img src="./readme-images/htmltabelonderzoek2.png" width="250" alt="Screenshot van de uitleg over HTML-tabellen"> <img src="./readme-images/imgonderzoek2.png" width="250" alt="Screenshot van de uitleg over het HTML-element img en de attributen src, width en alt"> <img src="./readme-images/fotostuctuuronderzoek2.png" width="250" alt="Screenshot van onderzoek naar het structureren van afbeeldingen in een README">
 
 #### Wat heb ik gedaan?
 
@@ -751,7 +751,7 @@ Omdat mijn naam nog steeds niet zichtbaar was, ben ik verder gaan zoeken. Uitein
 
 ### Opdracht: Zelftest
 
-<img src="./readme-images/HWIVI%20Zelftest.png" width="250" alt="HWIVI Zelftest"> <img src="./readme-images/Experimenteren%20met%20interactie.png" width="250" alt="Zelftest experimenteren met interactie">
+<img src="./readme-images/HWIVIZelftest.png" width="250" alt="HWIVI Zelftest"> <img src="./readme-images/experimenterenmetinteractie.png" width="250" alt="Zelftest experimenteren met interactie">
 
 #### Wat heb ik gedaan?
 

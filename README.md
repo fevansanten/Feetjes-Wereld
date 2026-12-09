@@ -1,5 +1,57 @@
 # Learning Log
 
+## 8 december 2026 | Sprint 2
+
+#### Stap 1: toetsenbordnavigatie
+
+<img src="./readme-images/toetsenbordnavigatie1.png" width="200" alt=" ">
+<img src="./readme-images/toetsenbordnavigatie2.png" width="200" alt=" ">
+
+<p>Tijdens deze opdracht heb ik de navigatie toegankelijk gemaakt voor toetsenbordgebruikers door spans te vervangen door links en duidelijke focus- en hoverstates toe te voegen. Met een skiplink kunnen gebruikers nu ook direct naar de hoofdinhoud navigeren.</p>
+
+#### Stap 2: De screenreader
+
+<img src="./readme-images/descreenreader1.png" width="200" alt=" "><img src="./readme-images/descreenreader2.png" width="200" alt=" "><img src="./readme-images/descreenreader3.png" width="200" alt=" ">
+
+<p>Om de pagina beter toegankelijk te maken voor screenreadergebruikers, heb ik semantische HTML-elementen, alt-teksten en een navigatielijst toegepast. Daarnaast heb ik de structuur van het formulier verbeterd met fieldsets, legends, labels en passende inputtypes.</p>
+
+#### Stap 3: contrast fixen
+
+<img src="./readme-images/contrastfixen1.png" width="200" alt=" "><img src="./readme-images/contrastfixen2.png" width="200" alt=" ">
+
+<p>Bij deze opdracht lag de focus op de leesbaarheid van de pagina. Door het kleurcontrast tussen de tekst en de achtergrond te verbeteren, is de pagina toegankelijker geworden voor mensen met een visuele beperking.</p>
+
+## 7 december 2026 | Sprint 2
+
+### Practicum toegankelijkheid
+
+### Bi-weekly geek 2
+
+<img src="./readme-images/biweeklygeek21.png" width="200" alt="Bi-weekly geek 2 deelvragen bedenken."><img src="./readme-images/biweeklygeek22.png" width="200" alt="Bi-weekly geek 2 onderzoekmethodes koppelen.">
+
+### Toegankelijkheid testen
+
+Fé Screenreader:
+
+1. Kopjes benoemt die niet duidelijk.
+1. Screenreader leest alles wel op volgorde op maar niet duidelijke beschrijving.
+1. Knoppen en linkjes worden goed benoemd.
+1. Mist aankondiging formulier, gaat meteen naar naam invullen
+1. Voor de kopjes heb je een H2 en .visually-hidden nodig. Zo wordt er duidelijk voorgelezen dat het een titel is zonder dat het zichbaar is op je website.
+
+Helena test Screenreader:
+
+1. Sterretjes noemt hij als link, maar moeten een knop zijn.
+2. Betere beschrijving van wat er gebeurd als je op de knop drukt.
+3. Formulier mist in de lijst van headings
+4. Voor de kopjes heb je een H2 en .visually-hidden nodig. Zo wordt er duidelijk voorgelezen dat het een titel is zonder dat het zichbaar is op je website.
+
+Alleen-een-toetsenbord:
+
+1. Ik kan niet met het toetsenbord een knop indrukken.
+2. De focus state is duidelijk, maar kan duidelijker bij de light mode.
+3. Kan niet op mijn kamer klikken.
+
 ## 4 december 2026 | Sprint 2
 
 ### HTML valideren
@@ -60,9 +112,7 @@ Feedback:
 
 ### Button Light & dark mode
 
-<img src="./readme-images/buttonverwerkt.png" width="200" alt="Knop toevoegen voor de light en dark mode.">
-<img src="./readme-images/lightdarkknop1.png" width="200" alt="knoppen toegevoegd, zonder styling.">
-<img src="./readme-images/lightdarkknop2.png" width="200" alt="Eindresultaat van de knoppen.">
+<img src="./readme-images/buttonverwerkt.png" width="200" alt="Knop toevoegen voor de light en dark mode."><img src="./readme-images/lightdarkknop1.png" width="200" alt="knoppen toegevoegd, zonder styling."><img src="./readme-images/lightdarkknop2.png" width="200" alt="Eindresultaat van de knoppen.">
 
 ## 2 december 2026 | Sprint 2
 
@@ -70,37 +120,29 @@ Feedback:
 
 #### Oefening 1: header nav main aside footer
 
-<img src="./readme-images/responsivelayout1.png" width="200" alt="Grid met één kolom">
-<img src="./readme-images/responsivelayout2.png" width="200" alt="Grid met drie kolommen">
-<img src="./readme-images/responsivelayout3.png" width="200" alt="Grid met drie kolommen">
-<img src="./readme-images/responsivelayout4.png" width="200" alt="Grid met vier kolommen en een verticale header">
+<img src="./readme-images/responsivelayout1.png" width="200" alt="Grid met één kolom"><img src="./readme-images/responsivelayout2.png" width="200" alt="Grid met drie kolommen"><img src="./readme-images/responsivelayout3.png" width="200" alt="Grid met drie kolommen"><img src="./readme-images/responsivelayout4.png" width="200" alt="Grid met vier kolommen en een verticale header">
+
 <p>Met grid-template-areas en media queries een responsive lay-out gemaakt. Afhankelijk van de schermbreedte verandert de indeling van één naar vier kolommen.</p>
 
 #### Oefening 2: vier images in een grid
 
-<img src="./readme-images/gridtemplateareas1.png" width="200" alt="Vier afbeeldingen onder elkaar">
-<img src="./readme-images/gridtemplateareas2.png" width="200" alt="Afbeeldingen in twee kolommen">
-<img src="./readme-images/gridtemplateareas3.png" width="200" alt="Afbeeldingen in drie kolommen">
-<img src="./readme-images/gridtemplateareas4.png" width="200" alt="Afbeeldingen in zes kolommen">
+<img src="./readme-images/gridtemplateareas1.png" width="200" alt="Vier afbeeldingen onder elkaar"><img src="./readme-images/gridtemplateareas2.png" width="200" alt="Afbeeldingen in twee kolommen"><img src="./readme-images/gridtemplateareas3.png" width="200" alt="Afbeeldingen in drie kolommen"><img src="./readme-images/gridtemplateareas4.png" width="200" alt="Afbeeldingen in zes kolommen">
+
 <p>Heb vier afbeeldingen in een grid geplaatst. Met behulp van media queries verandert de indeling van de afbeeldingen wanneer het scherm breder wordt.</p>
 
 #### Oefening 3: een card met een boa
 
-<img src="./readme-images/cardmeteenboa1.png" width="200" alt="Card met de afbeelding boven de tekst">
-<img src="./readme-images/cardmeteenboa2.png" width="200" alt="Card met de afbeelding naast de tekst">
+<img src="./readme-images/cardmeteenboa1.png" width="200" alt="Card met de afbeelding boven de tekst"><img src="./readme-images/cardmeteenboa2.png" width="200" alt="Card met de afbeelding naast de tekst">
+
 <p>Een responsive card gemaakt met grid-template-areas. Op een klein scherm staat de afbeelding boven de tekst en op een groter scherm naast de tekst.</p>
 
 ### Dark Pattern Herontwerp
 
-<img src="./readme-images/wireflow1.png" width="200" alt="Wireflow schets over dark-patterns.">
-<img src="./readme-images/wireflow2.png" width="200" alt="Wireflow schets over dark-patterns.">
-<img src="./readme-images/wireflow3.png" width="200" alt="Wireflow schets verbeterd">
+<img src="./readme-images/wireflow1.png" width="200" alt="Wireflow schets over dark-patterns."><img src="./readme-images/wireflow2.png" width="200" alt="Wireflow schets over dark-patterns."><img src="./readme-images/wireflow3.png" width="200" alt="Wireflow schets verbeterd">
 
 ### Opdracht: ns en plan een reis
 
-<img src="./readme-images/navigatie1.png" width="200" alt="NS reis plannen stap 1: Locatie kiezen">
-<img src="./readme-images/navigatie2.png" width="200" alt="NS reis plannen stap 2: Datum selecteren">
-<img src="./readme-images/navigatie3.png" width="200" alt="NS reis plannen stap 3: Vertrek tijd kiezen">
+<img src="./readme-images/navigatie1.png" width="200" alt="NS reis plannen stap 1: Locatie kiezen"><img src="./readme-images/navigatie2.png" width="200" alt="NS reis plannen stap 2: Datum selecteren"><img src="./readme-images/navigatie3.png" width="200" alt="NS reis plannen stap 3: Vertrek tijd kiezen">
 
 ### Spiekbrief
 

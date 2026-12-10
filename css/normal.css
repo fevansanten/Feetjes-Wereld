@@ -19,10 +19,29 @@ Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
 **************************/
 
 @font-face {
+  font-family: "BitcountPropSingle_Roman-light";
+  src: url(../fonts/Bitcount/BitcountPropSingle_Roman-SemiBold.woff2);
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
   font-family: "Chango-Regular";
   src: url(../fonts/Chango/Chango-Regular.ttf);
   font-weight: 400;
   font-style: normal;
+}
+
+@font-face {
+  font-family: "PermanentMarker-Regular";
+  src: url(../fonts/Permanent_Marker/PermanentMarker-Regular.ttf);
+  font-weight: 400;
+  font-style: normal;
+}
+
+::selection {
+  background: lightseagreen;
+  color: white;
 }
 
 /**************************
@@ -119,6 +138,8 @@ p {
   font-size: 2em;
   text-align: center;
   line-height: 1em;
+  font-family: "BitcountPropSingle_Roman-light";
+  src: url(../fonts/Bitcount/BitcountPropSingle_Roman-SemiBold.woff2);
 }
 
 ul {
@@ -152,6 +173,17 @@ img {
   max-width: 100%;
 }
 
+a:hover {
+  /* Verandert de kleuren wanneer je over een link beweegt */
+  background-color: var(--text);
+  color: var(--background);
+}
+
+button:active {
+  /* Maakt een knop kleiner wanneer je deze indrukt */
+  scale: 0.95;
+}
+
 /**************************
 * MARK: Header
 **************************/
@@ -174,14 +206,40 @@ header {
   font-size: clamp(0.7em, 1.2vw, 0.85em);
 }
 
-.theme legend {
-  display: none;
-}
-
 .theme label {
+  position: relative;
   display: flex;
   align-items: center;
   margin: 0;
+  padding: 0.5em;
+  border-radius: 0.5em;
+  cursor: pointer;
+  font-family: "Chango-Regular", sans-serif;
+}
+
+.theme input[type="radio"] {
+  appearance: none;
+  outline: 0;
+  border: none;
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.theme label:has(input:checked) {
+  background-color: var(--text);
+  color: var(--background);
+}
+
+.theme label:has(input:focus) {
+  outline: 0.3em solid var(--text);
+  outline-offset: 0.2em;
+}
+
+.theme input[type="radio"]:focus {
+  /* Verwijdert de dubbele focusrand */
+  outline: none;
 }
 
 /**************************
@@ -201,6 +259,23 @@ body {
   font-family: "Chango-Regular", sans-serif;
   background-color: var(--background);
   color: var(--text);
+}
+
+body > a:first-of-type {
+  position: absolute;
+  padding: 1em;
+  background: var(--text);
+  color: var(--background);
+  border-radius: 0.3em;
+  margin: 1em;
+  top: -5em;
+}
+
+body > a:first-of-type:focus {
+  top: 0;
+  outline: 0.3em solid var(--text);
+  outline-offset: 0.3em;
+  z-index: 100; /* zorgt dat de link boven andere elementen verschijnt */
 }
 
 /**************************
@@ -244,12 +319,14 @@ main {
 .raam {
   background-image: linear-gradient(darkblue, purple);
   width: 100%;
+  color: white;
   aspect-ratio: 1; /* zorgt ervoor dat de ramen vierkant blijven */
 }
 
 /* Bron: CMD HvA, CSS-practicum.
    Hover-effecten toegepast op de ramen van mijn flatgebouw. */
-.raam:nth-of-type(1):hover {
+.raam:nth-of-type(1):hover,
+.raam:nth-of-type(1):focus-visible {
   transform: scale(1.1); /* maakt het raam 10% groter */
 }
 
@@ -661,6 +738,7 @@ label {
   display: grid;
   gap: 0.25em;
   margin-block-end: 1em;
+  font-family: "BitcountPropSingle_Roman-light";
 }
 
 label:has(input[type="checkbox"]) {
@@ -679,6 +757,13 @@ input,
 textarea {
   font: inherit;
   border: 1px solid var(--highlight-invalid);
+  font-family: "PermanentMarker-Regular";
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--text);
+  cursor: pointer;
 }
 
 form fieldset {
@@ -696,11 +781,12 @@ form legend {
   font-weight: bold;
 }
 
+a:focus, /* Maakt zichtbaar welk element je hebt geselecteerd */
 input:focus,
 textarea:focus,
 button:focus {
-  outline: 0.2em solid var(--highlight-invalid);
-  outline-offset: 0.2em;
+  outline: 0.3em solid var(--text); /* geeft het element een gekleurde rand */
+  outline-offset: 0.3em; /* geeft het element een gekleurde rand */
 }
 
 input:hover,
@@ -715,7 +801,7 @@ textarea:valid {
 
 input:valid:focus,
 textarea:valid:focus {
-  outline: 0.2em solid var(--highlight-valid);
+  outline: 0.3em solid var(--text);
 }
 
 form fieldset:valid {

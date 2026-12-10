@@ -9,10 +9,12 @@
     <title>Feetje Wereld</title>
     <link rel="stylesheet" href="./css/normal.css" />
   </head>
+
   <body>
+    <a href="#formulier">Direct naar het formulier</a>
     <header>
       <fieldset class="theme">
-        <legend>Kleurenthema</legend>
+        <legend class="visually-hidden">Kleurenthema</legend>
 
         <label>
           <input type="radio" name="theme" value="light" />
@@ -53,8 +55,8 @@
       </div>
     </div>
 
-    <main>
-      <nav class="flat">
+    <main id="main">
+      <nav class="flat" aria-label="Kamers van Feetjes Wereld">
         <section class="ramen">
           <h2 class="visually-hidden">Ramen</h2>
           <button class="raam" popovertarget="wandelkamer">
@@ -111,26 +113,28 @@
 
     <footer>
       <p>Gemaakt door Fé</p>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li>
-          <a href="https://github.com/fevansanten/Feetjes-Wereld"
-            >Learning Log</a
-          >
-        </li>
-      </ul>
+      <nav aria-label="Footernavigatie">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="https://github.com/fevansanten/Feetjes-Wereld"
+              >Learning Log</a
+            >
+          </li>
+        </ul>
+      </nav>
 
-      <form>
+      <form id="formulier" aria-label="Berichtje sturen">
         <fieldset>
           <legend>Jouw berichtje</legend>
 
           <label>
-            Naam (verplicht)
+            Naam
             <input type="text" name="naam" required />
           </label>
 
           <label>
-            Email (verplicht)
+            Email
             <input type="email" name="mail" required />
           </label>
 

@@ -1,5 +1,27 @@
 # Learning Log
 
+## 10 december 2026 | Sprint 2
+
+#### Toegankelijkheid verbeteren na het testen
+
+1. Ik heb een skiplink toegevoegd, zodat gebruikers met het toetsenbord direct naar de inhoud kunnen gaan.
+2. De skiplink was eerst altijd zichtbaar, dit heb ik opgelost door hem alleen zichtbaar te maken wanneer hij focus heeft.
+3. Tijdens het testen kwam naar voren dat de focusstate in Light Mode niet duidelijk genoeg was, daarom heb ik de rand dikker gemaakt en de kleur aangepast.
+4. Ik heb een focusstate toegevoegd aan de links, zodat je tijdens het navigeren met het toetsenbord ziet welke link focus heeft.
+5. Ik heb de focusstate van ingevulde formuliervelden aangepast, zodat deze ook duidelijk zichtbaar blijft.
+6. Ik heb een focusstate toegevoegd aan de Light en Dark Mode-knoppen, omdat deze nog geen duidelijke focusrand hadden.
+7. Ik heb display: none bij de legend verwijderd en gebruik nu .visually-hidden, zodat de screenreader het kopje wel kan voorlezen.
+8. Bij het verwijderen van de CSS dacht ik dat ik een foutmelding kreeg, maar dit bleek Git te zijn die mijn wijzigingen liet zien.
+
+## 9 december 2026 | Sprint 2
+
+### Checkout
+
+1. Bedenkt wat je nog gaat doen voor vrijdag
+
+Doe het...
+Update je learning log met wat je gedaan hebt
+
 ## 8 december 2026 | Sprint 2
 
 #### Stap 1: toetsenbordnavigatie

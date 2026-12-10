@@ -203,12 +203,12 @@ p {
 
   h1 {
     font-size: 1.875em;
-    text-shadow: 1.5px 2px 0 var(--title-shadow);
+    text-shadow: 1px 1px 0.5px var(--title-shadow);
   }
 
   p {
     font-size: 1.125em;
-    text-shadow: 1px 1px 0 var(--subtitle-shadow);
+    text-shadow: 0.5px 0.5px 0.5px var(--subtitle-shadow);
   }
 }
 

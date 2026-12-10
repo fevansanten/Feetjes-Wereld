@@ -2,6 +2,24 @@
 
 ## 10 december 2026 | Sprint 2
 
+#### Vormgeving van de titel en subtitel
+
+<img src="./readme-images/h1_p_uiterlijk1.png" width="200" alt="Eerste vormgeving van de titel en subtitel."><img src="./readme-images/h1_p_uiterlijk2.png" width="200" alt="Aangepaste vormgeving van de titel en subtitel.">
+
+<p>Ik heb de lettertypes, lettergroottes en tekstschaduwen aangepast. Daarnaast heb ik ervoor gezorgd dat de titel en subtitel meeschalen op kleinere schermen en links uitgelijnd staan.</p>
+
+#### Vormgeving van het formulier in dark mode
+
+<img src="./readme-images/formulier_darkmode_1uiterlijk.png" width="200" alt="Eerste vormgeving van het formulier in dark mode."><img src="./readme-images/formulier_darkmode_uiterlijk2.png" width="200" alt="Aangepaste vormgeving van het formulier in dark mode.">
+
+<p>Ik heb de achtergrondkleuren, tekstkleuren en invoervelden aangepast, zodat het formulier beter aansluit bij de kleuren van mijn website in dark mode.</p>
+
+#### Vormgeving van het formulier in light mode
+
+<img src="./readme-images/formulier_lightmode_uiterlijk1.png" width="200" alt="Eerste vormgeving van het formulier in light mode."><img src="./readme-images/formulier_lightmode_uiterlijk2.png" width="200" alt="Aangepaste vormgeving van het formulier in light mode.">
+
+<p>Ik heb de kleuren van het formulier aangepast aan light mode. Daarnaast heb ik verschillende kleuren gebruikt om zichtbaar te maken of een invoerveld geldig of ongeldig is.</p>
+
 #### Toegankelijkheid verbeteren na het testen
 
 1. Ik heb een skiplink toegevoegd, zodat gebruikers met het toetsenbord direct naar de inhoud kunnen gaan.
@@ -15,31 +33,39 @@
 
 ## 9 december 2026 | Sprint 2
 
+### Uitleg van Sanne
+
+<img src="./readme-images/uitleglightdarkmodeknop.png" width="200" alt="Uitleg over de knoppen van light en dark mode.">
+
 ### Checkout
 
 1. Bedenkt wat je nog gaat doen voor vrijdag
 
-Doe het...
-Update je learning log met wat je gedaan hebt
+Voor vrijdag wil ik nog:
+
+- Mijn website testen op toegankelijkheid en aanpassen waar nodig.
+- Mijn bestanden opruimen en duidelijke namen geven.
+- In mijn Learning Log zetten wat ik heb aangepast.
+- De laatste versie op GitHub zetten.
 
 ## 8 december 2026 | Sprint 2
 
 #### Stap 1: toetsenbordnavigatie
 
-<img src="./readme-images/toetsenbordnavigatie1.png" width="200" alt=" ">
-<img src="./readme-images/toetsenbordnavigatie2.png" width="200" alt=" ">
+<img src="./readme-images/toetsenbordnavigatie1.png" width="200" alt="Navigatie stap 1.">
+<img src="./readme-images/toetsenbordnavigatie2.png" width="200" alt="Navigatie stap 1.">
 
 <p>Tijdens deze opdracht heb ik de navigatie toegankelijk gemaakt voor toetsenbordgebruikers door spans te vervangen door links en duidelijke focus- en hoverstates toe te voegen. Met een skiplink kunnen gebruikers nu ook direct naar de hoofdinhoud navigeren.</p>
 
 #### Stap 2: De screenreader
 
-<img src="./readme-images/descreenreader1.png" width="200" alt=" "><img src="./readme-images/descreenreader2.png" width="200" alt=" "><img src="./readme-images/descreenreader3.png" width="200" alt=" ">
+<img src="./readme-images/descreenreader1.png" width="200" alt="Stap 1: screenreader toegankelijkheid."><img src="./readme-images/descreenreader2.png" width="200" alt="Stap 2: screenreader toegankelijkheid."><img src="./readme-images/descreenreader3.png" width="200" alt="Stap 3: screenreader toegankelijkheid.">
 
 <p>Om de pagina beter toegankelijk te maken voor screenreadergebruikers, heb ik semantische HTML-elementen, alt-teksten en een navigatielijst toegepast. Daarnaast heb ik de structuur van het formulier verbeterd met fieldsets, legends, labels en passende inputtypes.</p>
 
 #### Stap 3: contrast fixen
 
-<img src="./readme-images/contrastfixen1.png" width="200" alt=" "><img src="./readme-images/contrastfixen2.png" width="200" alt=" ">
+<img src="./readme-images/contrastfixen1.png" width="200" alt="Stap 1: Contrast hulp."><img src="./readme-images/contrastfixen2.png" width="200" alt="Stap 2: Contrast hulp.">
 
 <p>Bij deze opdracht lag de focus op de leesbaarheid van de pagina. Door het kleurcontrast tussen de tekst en de achtergrond te verbeteren, is de pagina toegankelijker geworden voor mensen met een visuele beperking.</p>
 

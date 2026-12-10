@@ -212,16 +212,15 @@ p {
 
 .theme {
   display: flex;
-  justify-content: flex-end; /* plaatst de elementen rechts */
-  width: fit-content; /* maakt de container niet breder dan de inhoud */
-  margin-left: auto; /* schuift de container naar rechts */
+  width: fit-content;
+  margin-left: auto; /* Schuift de container naar rechts */
+  margin-right: 1em; /* Ruimte tot de rechterrand */
   gap: 0.5em;
   border: none;
-  background: transparent;
   padding: 0;
   font-size: clamp(0.7em, 1.2vw, 0.85em);
-  flex-wrap: wrap; /* Laat de knoppen indien nodig omslaan */
-  max-width: 100%; /* Voorkomt dat de container te breed wordt */
+  flex-wrap: wrap;
+  max-width: 100%;
 }
 
 .theme label {

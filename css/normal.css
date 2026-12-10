@@ -84,7 +84,7 @@ Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
   --title-shadow: light-dark(#c58ba9, var(--raspberry));
   --subtitle-shadow: light-dark(#ca8aee, var(--dark-teal));
 
-  --bg-invalid: light-dark(#c5e19a, #80445e);
+  --bg-invalid: light-dark(#b6d28b, #80445e);
   --bg-valid: light-dark(#8dd8cb, #32615e);
 
   --highlight-invalid: deeppink;

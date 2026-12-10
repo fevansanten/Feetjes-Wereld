@@ -93,7 +93,7 @@ Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
   color-scheme: light dark;
   --background: light-dark(#b8ddf2, #4b3c57);
   --text: light-dark(#4b3c57, #d4b9ff);
-  --building: light-dark(#049dbf, #6c829b);
+  --building: light-dark(#049dbf, #398b96);
 }
 
 /* Bron: CMD HvA, practicum CSS animaties.
@@ -203,10 +203,12 @@ p {
 
   h1 {
     font-size: 1.875em;
+    text-shadow: 1.5px 2px 0 var(--title-shadow);
   }
 
   p {
     font-size: 1.125em;
+    text-shadow: 1px 1px 0 var(--subtitle-shadow);
   }
 }
 

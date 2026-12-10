@@ -208,7 +208,7 @@ p {
 
   p {
     font-size: 1.125em;
-    text-shadow: 0.5px 0.5px 0.5px var(--subtitle-shadow);
+    text-shadow: 1px 1px 0 var(--subtitle-shadow);
   }
 }
 
@@ -749,14 +749,16 @@ main {
 
 #wandelkamer,
 #boekkamer {
-  width: 400px;
-  height: 400px;
-  margin: 100px auto;
+  width: min(90vw, 80vh, 400px);
+  aspect-ratio: 1;
+  height: auto;
+  margin: auto;
   perspective: 300px;
   perspective-origin: 25% 75%;
   border: none;
   padding: 0;
   overflow: hidden;
+  container-type: inline-size;
 }
 
 .kamer {

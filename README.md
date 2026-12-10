@@ -1,26 +1,81 @@
 # Learning Log
 
+## Inhoudsopgave
+
+**Sprint 2**
+
+Week 5
+
+- [11 december | Voortgang, Retrospect & sprintinlevering](#11-december-2026--sprint-2)
+- [10 december | Vormgeving & toegankelijkheid](#10-december-2026--sprint-2)
+- [9 december | Fonts, screenreader & light/dark mode](#9-december-2026--sprint-2)
+- [8 december | Toegankelijkheidspracticum](#8-december-2026--sprint-2)
+- [7 december | Toegankelijkheid testen & Bi-weekly Geek](#7-december-2026--sprint-2)
+
+Week 4
+
+- [4 december | HTML-validatie & feedback](#4-december-2026--sprint-2)
+- [3 december | 3D-kamer & themaknoppen](#3-december-2026--sprint-2)
+- [2 december | Responsive Grid & Dark Patterns](#2-december-2026--sprint-2)
+- [1 december | Formulieren](#1-december-2026--sprint-2)
+- [30 november | HTML-formulieren & cookies](#30-november-2026--sprint-2)
+
+**Sprint 1**
+
+Week 3
+
+- [27 november | Retrospect & sprintfeedback](#27-november-2026--sprint-1)
+- [25 november | Gestaltprincipes](#25-november-2026--sprint-1)
+- [24 november | Images & SVG](#24-november-2026--sprint-1)
+- [23 november | Responsive design & light/dark mode](#23-november-2026--sprint-1)
+- [22 november | Eerste websiteversie & gradients](#22-november-2026--sprint-1)
+
+Week 2
+
+- [20 november | CSS Grid & media queries](#20-november-2026--sprint-1)
+- [19 november | Schetsen, kleurenpaletten & fonts](#19-november-2026--sprint-1)
+- [18 november | Visual Research & conceptontwikkeling](#18-november-2026--sprint-1)
+- [17 november | Light & dark theme & presentatie](#17-november-2026--sprint-1)
+- [16 november | Verkenning Digital Garden](#16-november-2026--sprint-1)
+
+**Sprint 0**
+
+Week 1
+
+- [12 november | CSS-oefeningen & CSS Diner](#12-november-2026--sprint-0)
+- [11 november | Schetsen & micro-interacties](#11-november-2026--sprint-0)
+- [10 november | Learning Log & GitHub](#10-november-2026--sprint-0)
+- [9 november | Kick-off & zelftest](#9-november-2026--sprint-0)
+
+---
+
+## 11 december 2026 | Sprint 2
+
+### Zelfevaluatie formulier
+
+### Retrospect
+
 ## 10 december 2026 | Sprint 2
 
-#### Vormgeving van de titel en subtitel
+### Vormgeving van de titel en subtitel
 
 <img src="./readme-images/h1_p_uiterlijk1.png" width="200" alt="Eerste vormgeving van de titel en subtitel."><img src="./readme-images/h1_p_uiterlijk2.png" width="200" alt="Aangepaste vormgeving van de titel en subtitel.">
 
 <p>Ik heb de lettertypes, lettergroottes en tekstschaduwen aangepast. Daarnaast heb ik ervoor gezorgd dat de titel en subtitel meeschalen op kleinere schermen en links uitgelijnd staan.</p>
 
-#### Vormgeving van het formulier in dark mode
+### Vormgeving van het formulier in dark mode
 
 <img src="./readme-images/formulier_darkmode_1uiterlijk.png" width="200" alt="Eerste vormgeving van het formulier in dark mode."><img src="./readme-images/formulier_darkmode_uiterlijk2.png" width="200" alt="Aangepaste vormgeving van het formulier in dark mode.">
 
 <p>Ik heb de achtergrondkleuren, tekstkleuren en invoervelden aangepast, zodat het formulier beter aansluit bij de kleuren van mijn website in dark mode.</p>
 
-#### Vormgeving van het formulier in light mode
+### Vormgeving van het formulier in light mode
 
 <img src="./readme-images/formulier_lightmode_uiterlijk1.png" width="200" alt="Eerste vormgeving van het formulier in light mode."><img src="./readme-images/formulier_lightmode_uiterlijk2.png" width="200" alt="Aangepaste vormgeving van het formulier in light mode.">
 
 <p>Ik heb de kleuren van het formulier aangepast aan light mode. Daarnaast heb ik verschillende kleuren gebruikt om zichtbaar te maken of een invoerveld geldig of ongeldig is.</p>
 
-#### Toegankelijkheid verbeteren na het testen
+### Toegankelijkheid verbeteren na het testen
 
 1. Ik heb een skiplink toegevoegd, zodat gebruikers met het toetsenbord direct naar de inhoud kunnen gaan.
 2. De skiplink was eerst altijd zichtbaar, dit heb ik opgelost door hem alleen zichtbaar te maken wanneer hij focus heeft.
@@ -33,9 +88,32 @@
 
 ## 9 december 2026 | Sprint 2
 
+### Fonts aanpassen
+
+<img src="./readme-images/lettertypeveranderen1.png" width="200" alt="Formulier font veranderen."><img src="./readme-images/lettertypeveranderen2.png" width="200" alt="Bitcount font toegevoegd."><img src="./readme-images/lettertypeveranderen3.png" width="200" alt="Formulier vormgeven.">
+
+**Fonts aanpassen**
+
+<p>Ik heb ervoor gekozen om een handgeschreven lettertype toe te voegen aan de invoervelden van mijn formulier. Dit voelt persoonlijker aan en vind ik goed passen bij mij en mijn Digital Garden.
+
+Ook heb ik het lettertype Bitcount toegevoegd naar aanleiding van feedback van Charley. Zij gaf aan dat ik meer mocht experimenteren met de positionering en verschillende lettertypes. Dit heb ik vervolgens uitgeprobeerd.</p>
+
+### Feedback van de screenreader verwerken & testen
+
+<img src="./readme-images/testscreenreader1.png" width="200" alt="Testen met de screenreader 1."><img src="./readme-images/testscreenreader2.png" width="200" alt="Testen met de screenreader 2.">
+
+**Feedback van de screenreader verwerken & testen**
+
+<p>Ik heb de feedback van de toegankelijkheidstest verwerkt en mijn website opnieuw getest met de screenreader. Zo heb ik een aria-label toegevoegd aan mijn formulier, zodat het doel van het formulier duidelijk wordt voor screenreadergebruikers.</p>
+
 ### Uitleg van Sanne
 
 <img src="./readme-images/uitleglightdarkmodeknop.png" width="200" alt="Uitleg over de knoppen van light en dark mode.">
+<img src="./readme-images/lightdarkmodeknop1.png" width="200" alt="Inspector bekijken om te kijken wat fout gaat.">
+
+**Uitleg van Sanne**
+
+<p>Sanne heeft mij uitleg gegeven over het vormgeven van de light- en darkmodeknoppen. Met behulp van de inspector heb ik onderzocht hoe ik de standaard selectiebolletjes van de radiobuttons kan verbergen.</p>
 
 ### Checkout
 
@@ -50,20 +128,20 @@ Voor vrijdag wil ik nog:
 
 ## 8 december 2026 | Sprint 2
 
-#### Stap 1: toetsenbordnavigatie
+### Stap 1: toetsenbordnavigatie
 
 <img src="./readme-images/toetsenbordnavigatie1.png" width="200" alt="Navigatie stap 1.">
 <img src="./readme-images/toetsenbordnavigatie2.png" width="200" alt="Navigatie stap 1.">
 
 <p>Tijdens deze opdracht heb ik de navigatie toegankelijk gemaakt voor toetsenbordgebruikers door spans te vervangen door links en duidelijke focus- en hoverstates toe te voegen. Met een skiplink kunnen gebruikers nu ook direct naar de hoofdinhoud navigeren.</p>
 
-#### Stap 2: De screenreader
+### Stap 2: De screenreader
 
 <img src="./readme-images/descreenreader1.png" width="200" alt="Stap 1: screenreader toegankelijkheid."><img src="./readme-images/descreenreader2.png" width="200" alt="Stap 2: screenreader toegankelijkheid."><img src="./readme-images/descreenreader3.png" width="200" alt="Stap 3: screenreader toegankelijkheid.">
 
 <p>Om de pagina beter toegankelijk te maken voor screenreadergebruikers, heb ik semantische HTML-elementen, alt-teksten en een navigatielijst toegepast. Daarnaast heb ik de structuur van het formulier verbeterd met fieldsets, legends, labels en passende inputtypes.</p>
 
-#### Stap 3: contrast fixen
+### Stap 3: contrast fixen
 
 <img src="./readme-images/contrastfixen1.png" width="200" alt="Stap 1: Contrast hulp."><img src="./readme-images/contrastfixen2.png" width="200" alt="Stap 2: Contrast hulp.">
 

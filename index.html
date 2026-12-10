@@ -32,15 +32,20 @@
       <p>Een kijkje in mijn brein</p>
     </header>
 
-    <div id="wandelkamer" popover>
-      <div class="kamer">
-        <div class="wand achterwand"></div>
-        <div class="wand rechterwand"></div>
-        <div class="wand linkerwand"></div>
-        <div class="wand plafond"></div>
-        <div class="wand vloer"></div>
+    <dialog id="kamer-popup" aria-label="Wandelkamer">
+      <button class="sluiten" aria-label="Kamer sluiten">✕</button>
+      <div class="perspectief">
+        <div class="camera">
+          <div class="kamer">
+            <div class="wand achterwand"></div>
+            <div class="wand linkerwand"></div>
+            <div class="wand rechterwand"></div>
+            <div class="wand plafond"></div>
+            <div class="wand vloer"></div>
+          </div>
+        </div>
       </div>
-    </div>
+    </dialog>
 
     <div id="boekkamer" popover>
       <div class="kamer">
@@ -60,7 +65,7 @@
       <nav class="flat" aria-label="Kamers van Feetjes Wereld">
         <section class="ramen">
           <h2 class="visually-hidden">Ramen</h2>
-          <button class="raam" popovertarget="wandelkamer">
+          <button class="raam" id="wandelraam">
             Wandeling met een vriendin
           </button>
 

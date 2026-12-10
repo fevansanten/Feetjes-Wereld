@@ -10,10 +10,6 @@ Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
   width: 1px;
 }
 
-.noscroll {
-  overflow: hidden;
-}
-
 /**************************
 * MARK: Fonts
 **************************/
@@ -90,7 +86,6 @@ Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
   --highlight-invalid: deeppink;
   --highlight-valid: rgb(116, 232, 143);
 
-  color-scheme: light dark;
   --background: light-dark(#b8ddf2, #4b3c57);
   --text: light-dark(#4b3c57, #d4b9ff);
   --building: light-dark(#049dbf, #398b96);
@@ -322,7 +317,6 @@ main {
   @media (width > 40em) {
     /* past de onderstaande CSS toe als het scherm breder is dan 40em */
     grid-template-columns: repeat(4, 1fr); /*toont vier ramen naast elkaar */
-    gap: 1em; /* vergroot de ruimte tussen de ramen */
   }
 }
 
@@ -747,7 +741,6 @@ main {
    
    De technieken met behulp van ChatGPT gecombineerd en de code gecontroleerd op fouten. */
 
-#wandelkamer,
 #boekkamer {
   width: min(90vw, 80vh, 400px);
   aspect-ratio: 1;
@@ -769,11 +762,6 @@ main {
   transform-origin: center center 200px;
   transform: rotateY(0deg);
   transition: transform 1s;
-}
-
-#wandelkamer:hover .kamer {
-  transform: translate3d(0, 0, 50px) /* beweegt de kamer naar voren */
-    rotateY(20deg) /* draait de kamer horizontaal */ rotateX(-10deg); /* draait de kamer verticaal */
 }
 
 .wand {
@@ -811,11 +799,92 @@ main {
 }
 
 /**************************
+* MARK: Kamer popup
+**************************/
+
+#kamer-popup {
+  width: min(94vw, 80vh, 50em);
+  max-width: 100%;
+  max-height: 95vh;
+  padding: 0;
+  border: none;
+  background-color: var(--background);
+  color: var(--text);
+  overflow: hidden;
+}
+
+#kamer-popup::backdrop {
+  background-color: rgb(0 0 0 / 75%);
+  backdrop-filter: blur(0.3em);
+}
+
+/**************************
+* MARK: 3D-perspectief
+**************************/
+
+.perspectief {
+  width: 100%;
+  aspect-ratio: 1;
+  container-type: inline-size;
+  perspective: 700px;
+  perspective-origin: center;
+  overflow: hidden;
+}
+
+/**************************
+* MARK: Camera
+**************************/
+
+.camera {
+  --camera-x: 0px;
+  --camera-y: 0px;
+  --camera-z: 0px;
+  --camera-rotate: 0deg;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: translate3d(var(--camera-x), var(--camera-y), var(--camera-z))
+    rotateY(var(--camera-rotate));
+  transition: transform 1.2s ease-in-out;
+}
+
+/**************************
+* MARK: Wandelkamer
+**************************/
+
+#kamer-popup .kamer {
+  --rotate-x: 0deg;
+  --rotate-y: 0deg;
+  --diepte: 50cqw;
+  transform-origin: center;
+  transform: rotateX(var(--rotate-x)) rotateY(var(--rotate-y));
+  transition: transform 0.2s ease-out;
+}
+
+#kamer-popup .achterwand {
+  transform: translateZ(calc(-1 * var(--diepte)));
+}
+
+#kamer-popup .linkerwand {
+  transform: rotateY(90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+#kamer-popup .rechterwand {
+  transform: rotateY(-90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+#kamer-popup .plafond {
+  transform: rotateX(-90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+#kamer-popup .vloer {
+  transform: rotateX(90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+/**************************
 * MARK: Boekkamer
 **************************/
-#boekkamer.achterwand {
-  transform: translateZ(-200px);
-}
 
 .book {
   position: absolute;
@@ -928,7 +997,6 @@ form fieldset {
 }
 
 form legend {
-  float: center; /* Plaatst de titel binnen het fieldset */
   width: 100%;
   padding: 1em;
   font-weight: bold;
@@ -953,11 +1021,6 @@ textarea:hover {
 input:valid,
 textarea:valid {
   border: 1px solid var(--highlight-valid);
-}
-
-input:valid:focus,
-textarea:valid:focus {
-  outline: 0.3em solid var(--text);
 }
 
 form fieldset:valid {

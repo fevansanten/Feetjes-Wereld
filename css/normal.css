@@ -73,8 +73,20 @@ Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
   --navy: navy;
   --cyan: cyan;
   --limegreen: limegreen;
-  --bg-invalid: rgb(87, 124, 199);
-  --bg-valid: lightgreen;
+
+  --pistachio: #c5e19a;
+  --raspberry: #80445e;
+  --peach: #f5b5a0;
+  --teal: #225451;
+  --soft-turquoise: #8dd8cb;
+  --dark-teal: #1a8c85;
+
+  --title-shadow: light-dark(#c58ba9, var(--raspberry));
+  --subtitle-shadow: light-dark(#ca8aee, var(--dark-teal));
+
+  --bg-invalid: light-dark(#c5e19a, #80445e);
+  --bg-valid: light-dark(#8dd8cb, #32615e);
+
   --highlight-invalid: deeppink;
   --highlight-valid: rgb(116, 232, 143);
 
@@ -128,35 +140,11 @@ html:has(input[name="theme"][value="dark"]:checked) {
   color-scheme: dark; /* activeert dark mode */
 }
 
-h1 {
-  font-size: 4em;
-  text-align: center;
-  margin-top: 1em;
-}
-
-p {
-  font-size: 2em;
-  text-align: center;
-  line-height: 1em;
-  font-family: "BitcountPropSingle_Roman-light";
-  src: url(../fonts/Bitcount/BitcountPropSingle_Roman-SemiBold.woff2);
-}
-
 ul {
   list-style-type: none;
   text-align: center;
   font-size: 1em;
   margin-bottom: 3em;
-}
-
-@media (width <= 40em) {
-  h1 {
-    font-size: 1.875em;
-  }
-
-  p {
-    font-size: 1.125em;
-  }
 }
 
 /**************************
@@ -192,6 +180,34 @@ header {
   font-family: "Chango-Regular", sans-serif;
   background-color: var(--background);
   color: var(--text);
+  width: min(90vw, 50em);
+  margin-inline: auto;
+  text-align: left;
+}
+
+h1 {
+  font-size: 4em;
+  margin-top: 1em;
+  text-shadow: 3px 4px 0 var(--title-shadow);
+}
+
+p {
+  font-size: 2em;
+  line-height: 1em;
+  font-family: "BitcountPropSingle_Roman-light";
+  text-shadow: 2px 2px 0 var(--subtitle-shadow);
+}
+
+@media (width <= 40em) {
+  /* Past de lettergrootte aan op kleinere schermen */
+
+  h1 {
+    font-size: 1.875em;
+  }
+
+  p {
+    font-size: 1.125em;
+  }
 }
 
 .theme {
@@ -240,15 +256,6 @@ header {
 .theme input[type="radio"]:focus {
   /* Verwijdert de dubbele focusrand */
   outline: none;
-}
-
-/**************************
-* MARK: Footer
-**************************/
-
-footer {
-  font-size: 1em;
-  text-align: center;
 }
 
 /**************************
@@ -725,104 +732,6 @@ main {
 .raam:nth-of-type(44) {
   background-image: radial-gradient(circle, var(--red) 30%, white 30%);
 }
-/**************************
-* MARK: Form
-**************************/
-
-form {
-  max-width: 30em;
-  margin-inline: auto;
-}
-
-label {
-  display: grid;
-  gap: 0.25em;
-  margin-block-end: 1em;
-  font-family: "BitcountPropSingle_Roman-light";
-}
-
-label:has(input[type="checkbox"]) {
-  display: flex;
-  align-items: baseline;
-}
-
-textarea {
-  field-sizing: content;
-  min-height: 10lh;
-  padding: 1em;
-  caret-color: var(--highlight-invalid);
-}
-
-input,
-textarea {
-  font: inherit;
-  border: 1px solid var(--highlight-invalid);
-  font-family: "PermanentMarker-Regular";
-}
-
-input[type="checkbox"],
-input[type="radio"] {
-  accent-color: var(--text);
-  cursor: pointer;
-}
-
-form fieldset {
-  border: none;
-  padding: 1em;
-  background: var(--bg-invalid);
-  margin-block-end: 1em;
-}
-
-form legend {
-  background: inherit;
-  width: 100%;
-  margin: 0 -1em;
-  padding: 1em;
-  font-weight: bold;
-}
-
-a:focus, /* Maakt zichtbaar welk element je hebt geselecteerd */
-input:focus,
-textarea:focus,
-button:focus {
-  outline: 0.3em solid var(--text); /* geeft het element een gekleurde rand */
-  outline-offset: 0.3em; /* geeft het element een gekleurde rand */
-}
-
-input:hover,
-textarea:hover {
-  border: 1px solid var(--highlight-valid);
-}
-
-input:valid,
-textarea:valid {
-  border: 1px solid var(--highlight-valid);
-}
-
-input:valid:focus,
-textarea:valid:focus {
-  outline: 0.3em solid var(--text);
-}
-
-form fieldset:valid {
-  background: var(--bg-valid);
-}
-
-form button {
-  font: inherit;
-  padding: 0.75em 1.5em;
-  border: none;
-  border-radius: 0.5em;
-  background: var(--bg-invalid);
-}
-
-form button:hover {
-  background: var(--bg-valid);
-}
-
-form:valid button {
-  background: var(--highlight-valid);
-}
 
 /**************************
 * MARK: 3D-kamer
@@ -951,4 +860,117 @@ form:valid button {
   height: 100%;
   width: 100%;
   background: deeppink;
+}
+
+/**************************
+* MARK: Footer
+**************************/
+
+footer {
+  font-size: 1em;
+  text-align: left;
+  width: min(90vw, 50em);
+  margin-inline: auto;
+}
+
+/**************************
+* MARK: Form
+**************************/
+
+form {
+  max-width: 30em;
+  margin-inline: auto;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+  font-family: "BitcountPropSingle_Roman-light";
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+
+input,
+textarea {
+  font: inherit;
+  border: 1px solid var(--highlight-invalid);
+  font-family: "PermanentMarker-Regular";
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--text);
+  cursor: pointer;
+}
+
+form fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+  border-radius: 2em;
+}
+
+form legend {
+  float: center; /* Plaatst de titel binnen het fieldset */
+  width: 100%;
+  padding: 1em;
+  font-weight: bold;
+  font-size: 1em;
+  text-align: center;
+  transform: translateY(1em); /* Verplaatst de titel naar beneden */
+}
+
+a:focus, /* Maakt zichtbaar welk element je hebt geselecteerd */
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.3em solid var(--text); /* geeft het element een gekleurde rand */
+  outline-offset: 0.3em; /* geeft het element een gekleurde rand */
+}
+
+input:hover,
+textarea:hover {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.3em solid var(--text);
+}
+
+form fieldset:valid {
+  background: var(--bg-valid);
+}
+
+form button {
+  font: inherit;
+  padding: 0.75em 1.5em;
+  border: none;
+  border-radius: 0.5em;
+  background: var(--bg-invalid);
+}
+
+form button:hover {
+  background: var(--bg-valid);
+}
+
+form:valid button {
+  background: var(--highlight-valid);
 }

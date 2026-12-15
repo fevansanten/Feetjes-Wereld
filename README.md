@@ -58,8 +58,6 @@ Week 1
 
 ## 14 december 2026 | Sprint 3
 
-### Sprintplanning + WS 1
-
 ### Samen lezen
 
 ### Play the rules
@@ -407,7 +405,7 @@ Voorbeelden:
 ### Rankschrikken van schetsen
 
 <img src="./readme-images/schetsenrankschrikken.png" width="200" alt="Het rankschrikken van schetsen.">
-<img src="./readme-images/zelfevaluatiesprint1.png" width="200" alt="Zelfevaluatie Sprint 1.">
+<img src="./readme-images/Zelfevaluatiesprint1.png" width="200" alt="Zelfevaluatie Sprint 1.">
 
 <p>Do’s:
 

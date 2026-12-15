@@ -701,7 +701,7 @@ Ik zou het liefst verder willen met schets 2 en 3, waarbij je echt naar binnen k
 
 #### Opdracht 3: Responsive afbeelding
 
-<img src="./readme-images/light-dark6.png" width="300" alt="hardloper licht"><img src="./readme-images/light-dark7.png" width="300" alt="hardloper donker">
+<img src="./readme-images/light-dark6.png" width="300" alt="hardloper licht"><img src="./readme-images/light&dark7.png" width="300" alt="hardloper donker">
 
 <p>Voor deze oefening heb ik gewerkt met afbeeldingen van hardlopers. Met het picture-element en source heb ik verschillende afbeeldingen toegevoegd voor lichte en donkere thema's en verschillende schermformaten. Hierdoor weet ik hoe je afbeeldingen automatisch kunt laten veranderen op basis van de instellingen en schermgrootte van de gebruiker.</p>
 

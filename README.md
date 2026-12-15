@@ -2,6 +2,13 @@
 
 ## Inhoudsopgave
 
+**Sprint 3**
+
+Week 6
+
+- [15 december | Practicum typografie](#15-december-2026--sprint-3)
+- [14 december | Sprintplanning + WS 1](#14-december-2026--sprint-3)
+
 **Sprint 2**
 
 Week 5
@@ -49,9 +56,59 @@ Week 1
 
 ---
 
+## 14 december 2026 | Sprint 3
+
+### Sprintplanning + WS 1
+
+### Samen lezen
+
+### Play the rules
+
+### Check-out
+
+**Leg uit wat er met de volgende termen bedoeld wordt:**
+
+**Kerning:** ruimte tussen 2 letters
+
+**Tracking:** ruimte tussen alle letters
+
+**Leading:** afstand tussen tekstregels
+
+**Flush-left:** links uitgelijnd
+
+**Flush-right:** rechts uitgelijnd
+
+**Centered:** In het midden uitgelijnd
+
+**Justified:** Links en rechts uitgevuld
+
+**Indent:** Tekst laten inspringen
+
+**Outdent:** Tekst buiten de marge laten uitsteken
+
+**Modular scale:** Maten volgens een vaste verhouding
+
+**Movable type:** Losse, herbruikbare drukletters
+
+**Focus punt:** Waar je als eerste naar kijkt
+
+**5 soorten contrast:** Grootte, kleur, licht-donker, vorm en richting
+
+**Spatial tension:** Ruimtelijke spanning tussen elementen
+
+**Wat is jouw ideale regellengte (measure)? Leg uit waarom.**
+
+Mijn ideale regellengte is ongeveer 40 (mobiel) tot 70 (laptop) tekens per regel, omdat dit prettig leest en je gemakkelijk de volgende regel kunt vinden.
+
+**Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?**
+
+Ik zou grootte gebruiken, omdat grotere elementen sneller opvallen en je daarmee duidelijk kunt aangeven welke informatie het belangrijkst is.
+
 ## 11 december 2026 | Sprint 2
 
 ### Zelfevaluatie formulier
+
+<img src="./readme-images/Zelfevaluatiesprint2.png" width="200" alt="Zelfevaluatie Sprint 2.">
 
 ### Retrospect
 
@@ -350,6 +407,8 @@ Voorbeelden:
 ### Rankschrikken van schetsen
 
 <img src="./readme-images/schetsenrankschrikken.png" width="200" alt="Het rankschrikken van schetsen.">
+<img src="./readme-images/zelfevaluatiesprint1.png" width="200" alt="Zelfevaluatie Sprint 1.">
+
 <p>Do’s:
 
 - Aantekening bij de schetsen

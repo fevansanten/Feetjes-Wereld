@@ -6,6 +6,7 @@
 
 Week 6
 
+- [16 december | ](#16-december-2026--sprint-3)
 - [15 december | Practicum typografie](#15-december-2026--sprint-3)
 - [14 december | Sprintplanning + WS 1](#14-december-2026--sprint-3)
 

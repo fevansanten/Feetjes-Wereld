@@ -913,7 +913,7 @@ main {
   left: -20px;
   width: 20px;
   height: 100%;
-  background: darkblue;
+  background: #22264a;
   transform: skewY(-45deg);
   transform-origin: right top;
 }
@@ -936,7 +936,8 @@ main {
   left: 0;
   height: 100%;
   width: 100%;
-  background: deeppink;
+  background: url(../images/boekcover.jpg);
+  background-size: cover;
 }
 
 /**************************

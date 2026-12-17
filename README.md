@@ -6,10 +6,10 @@
 
 Week 6
 
-<!-- - [16 december | Hiërarchie en Grid & Practicum variabele fonts](#16-december-2026--sprint-3) -->
-
-- [15 december | Practicum typografie](#15-december-2026--sprint-3)
-- [14 december | Sprintplanning + WS 1](#14-december-2026--sprint-3)
+- [17 december | Typografische experimenten in HTML & CSS](#17-december-2026--sprint-3)
+- [16 december | Typografische schetsen & practicum variabele fonts](#16-december-2026--sprint-3)
+- [15 december | 3D-boekcover, hiërarchie & grid](#15-december-2026--sprint-3)
+- [14 december | Typografie, Play the Rules & schetsen](#14-december-2026--sprint-3)
 
 **Sprint 2**
 
@@ -58,11 +58,85 @@ Week 1
 
 ---
 
+## 17 december 2026 | Sprint 3
+
+<img src="./readme-images/songtekstdesignen3.png" width="200" alt="Experiment met tekstvervorming 1">
+<p>Ik heb letters binnen woorden verwisseld en verschillende classes toegevoegd om de tekst afzonderlijk vorm te geven.</p>
+<img src="./readme-images/songtekstdesignen4.png" width="200" alt="Experiment met tekstvervorming 2">
+<p>Met negatieve letter-spacing heb ik ervoor gezorgd dat bepaalde letters elkaar overlappen.</p>
+<img src="./readme-images/songtekstdesignen5.png" width="200" alt="Experiment met tekstvervorming 3">
+<p>Voor het effect van dansende letters heb ik gebruikgemaakt van translateY(), waarmee ik letters omhoog en omlaag kan verplaatsen.</p>
+<img src="./readme-images/songtekstdesignen6.png" width="200" alt="Experiment met tekstvervorming 4">
+<p>Tijdens het experimenteren heb ik ook gekeken naar het spiegelen, vervagen en vervormen van letters.</p>
+<img src="./readme-images/songtekstdesignen7.png" width="200" alt="Experiment met tekstvervorming 5">
+<p>Daarna ben ik aan de slag gegaan met de tekstindeling, waarbij ik meer witruimte rondom het tekstblok heb gecreëerd.</p>
+<img src="./readme-images/songtekstdesignen8.png" width="200" alt="Experiment met tekstvervorming 6">
+<p>Ik was benieuwd hoe de songtekst eruit zou zien als alle regels gecentreerd waren.</p>
+<img src="./readme-images/songtekstdesignen9.png" width="200" alt="Experiment met tekstvervorming 7">
+<p>Met behulp van Flexbox heb ik geëxperimenteerd met de positionering van de header, tekst en footer.</p>
+<img src="./readme-images/songtekstdesignen10.png" width="200" alt="Experiment met tekstvervorming 8">
+<p>Omdat het woord ‘Ze’ vaak terugkomt in de songtekst, heb ik dit groter en dikker gemaakt om meer hiërarchie te creëren.</p>
+<img src="./readme-images/songtekstdesignen11.png" width="200" alt="Experiment met tekstvervorming 9 ">
+<p>Uiteindelijk vond ik de dansende en overlappende letters het interessantst. Daarom heb ik deze effecten op meerdere plekken laten terugkomen.</p>
+
+## 16 december 2026 | Sprint 3
+
+### Schetsen
+
+<img src="./readme-images/songtekstschets5.png" width="200" alt="Schets van typografische vormgeving 8 & 9."><img src="./readme-images/songtekstschets6.png" width="200" alt="Schets van typografische vormgeving 10 & 11."><img src="./readme-images/songtekstschets7.png" width="200" alt="Schets van typografische vormgeving 12.">
+
+### Songtext vormgeven in HTML en CSS
+
+<img src="./readme-images/songtekstdesignen1.png" width="200" alt="">
+<p>Ik heb de songtekst in mijn HTML-bestand gezet en het lettertype Seraphs toegevoegd.</p>
+<img src="./readme-images/songtekstdesignen2.png" width="200" alt="">
+<p>Ik heb met br de songtekst opgedeeld in afzonderlijke regels, zodat de tekst meer structuur krijgt.</p>
+
+## 15 december 2026 | Sprint 3
+
+<img src="./readme-images/boekcover1.png" width="200" alt="Foto overtrekken in Illustator."><img src="./readme-images/boekcover2.png" width="200" alt="Boekcover toevoegen aan mijn 3D boek.">
+
+### Check-out
+
+**Waarom is het goed om een grid in je ontwerp toe te passen?**
+
+Voor de ontwerper zorgt het voor structuur tijdens het ontwerpen en voor de bezoeker zorgt het voor overzicht.
+
+**Noem een reden voor de ontwerper en een voor de bezoeker.**
+
+3 redenen voor de ontwerper:
+
+1. Geeft structuur en houvast.
+2. Maakt het makkelijker om elementen uit te lijnen.
+3. Zorgt voor consistentie in het ontwerp.
+
+3 redenen voor de bezoeker:
+
+1. Zorgt voor overzicht.
+2. Maakt informatie makkelijker vindbaar.
+3. Creëert rust en herkenbaarheid.
+
+**Noem drie manieren om chaos in je ontwerp te voorkomen.**
+
+1. Voldoende witruimte gebruiken.
+2. Consistent zijn in je vormgeving.
+3. Een duidelijke hiërarchie aanbrengen.
+
+**Hoeveel gekkigheid moet er in je werk zitten?**
+
+Ik denk dat er best wat gekkigheid in je werk mag zitten, zolang het ontwerp begrijpelijk blijft en de boodschap nog goed overkomt.
+
 ## 14 december 2026 | Sprint 3
 
 ### Samen lezen
 
+<img src="./readme-images/typografietekst.png" width="200" alt="Aantekeningen over typografie en het doorbreken van ontwerpregels.">
+
 ### Play the rules
+
+<img src="./readme-images/songtextonderzoek.png" width="200" alt="Songtext van Tijdsgeest van Ijsland doornemen.">
+
+<img src="./readme-images/songtekstschets1.png" width="200" alt="Schets van typografische vormgeving 1 & 2."><img src="./readme-images/songtekstschets2.png" width="200" alt="Schets van typografische vormgeving 3 & 4."><img src="./readme-images/songtekstschets3.png" width="200" alt="Schets van typografische vormgeving 5 & 6."><img src="./readme-images/songtekstschets4.png" width="100" alt="Schets van typografische vormgeving 7.">
 
 ### Check-out
 
@@ -110,7 +184,14 @@ Ik zou grootte gebruiken, omdat grotere elementen sneller opvallen en je daarmee
 
 <img src="./readme-images/Zelfevaluatiesprint2.png" width="200" alt="Zelfevaluatie Sprint 2.">
 
+<img src="./readme-images/contrasttest1.png" width="200" alt="Contrast test light mode"><img src="./readme-images/contrasttest2.png" width="200" alt="Contrast test dark mode">
+
 ### Retrospect
+
+<img src="./readme-images/Retrospect2blz1.png" width="200" alt="Retrospect 2 bladzijde 1.">
+<img src="./readme-images/ 
+Retrospect2blz2.png" width="200" alt="Retrospect 2 bladzijde 2.">
+<img src="./readme-images/retrospect2blz3.png" width="200" alt="Retrospect 2 bladzijde 3.">
 
 ## 10 december 2026 | Sprint 2
 
@@ -244,6 +325,10 @@ Alleen-een-toetsenbord:
 ### Perspective box
 
 <img src="./readme-images/perspectivebox.png" width="200" alt="Experimenteren met een box in CSS."><img src="./readme-images/perspectiveboxgrote1.png" width="200" alt="Experimenteren met een box in CSS."><img src="./readme-images/perspectivebox2.png" width="200" alt="Experimenteren met een box in CSS."><img src="./readme-images/perspectivebox3.png" width="200" alt="Experimenteren met een box in CSS.">
+
+### WCAG Checklist
+
+<img src="./readme-images/wcagchecklist1.png" width="100" alt="Ingevulde WCAG-checklist bladzijde 1."><img src="./readme-images/wcagchecklist2.png" width="100" alt="Ingevulde WCAG-checklist bladzijde 2."><img src="./readme-images/wcagchecklist3.png" width="100" alt="Ingevulde WCAG-checklist bladzijde 3."><img src="./readme-images/wcagchecklist4.png" width="100" alt="Ingevulde WCAG-checklist bladzijde 4.">
 
 ### Checkout
 

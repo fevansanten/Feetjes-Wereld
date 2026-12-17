@@ -136,6 +136,8 @@ Ik denk dat er best wat gekkigheid in je werk mag zitten, zolang het ontwerp beg
 
 <img src="./readme-images/songtextonderzoek.png" width="200" alt="Songtext van Tijdsgeest van Ijsland doornemen.">
 
+### Schetsen songtext
+
 <img src="./readme-images/songtekstschets1.png" width="200" alt="Schets van typografische vormgeving 1 & 2."><img src="./readme-images/songtekstschets2.png" width="200" alt="Schets van typografische vormgeving 3 & 4."><img src="./readme-images/songtekstschets3.png" width="200" alt="Schets van typografische vormgeving 5 & 6."><img src="./readme-images/songtekstschets4.png" width="100" alt="Schets van typografische vormgeving 7.">
 
 ### Check-out

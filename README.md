@@ -184,7 +184,9 @@ Ik zou grootte gebruiken, omdat grotere elementen sneller opvallen en je daarmee
 
 ### Zelfevaluatie formulier
 
-<img src="./readme-images/Retrospect2blz1.png" width="200" alt="Retrospect 2 bladzijde 1."><img src="./readme-images/Retrospect2blz2.png" width="200" alt="Retrospect 2 bladzijde 2."><img src="./readme-images/Retrospect2blz3.png" width="200" alt="Retrospect 2 bladzijde 3.">
+<img src="./readme-images/retrospect2blz1.png" width="200" alt="Retrospect 2 bladzijde 1.">
+<img src="./readme-images/retrospect2blz2.png" width="200" alt="Retrospect 2 bladzijde 2.">
+<img src="./readme-images/retrospect2blz3.png" width="200" alt="Retrospect 2 bladzijde 3.">
 
 ### Retrospect
 

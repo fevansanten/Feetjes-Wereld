@@ -6,6 +6,7 @@
 
 Week 6
 
+- [18 december | Variable Fonts + Voortgang](#18-december-2026--sprint-3)
 - [17 december | Typografische experimenten in HTML & CSS](#17-december-2026--sprint-3)
 - [16 december | Typografische schetsen & practicum variabele fonts](#16-december-2026--sprint-3)
 - [15 december | 3D-boekcover, hiërarchie & grid](#15-december-2026--sprint-3)
@@ -58,7 +59,15 @@ Week 1
 
 ---
 
+## 18 december 2026 | Sprint 3
+
+### SVG kerstkaart maken in VSCodium
+
+<img src="./readme-images/kerstkaart1.png" width="200" alt="SVG code kerstkaart 1."><img src="./readme-images/kerstkaart2.png" width="200" alt="SVG code kerstkaart 2."><img src="./readme-images/kerstkaart3.png" width="200" alt="SVG code kerstkaart 3.">
+
 ## 17 december 2026 | Sprint 3
+
+### Sogtekst vormgeven
 
 <img src="./readme-images/songtekstdesignen3.png" width="200" alt="Experiment met tekstvervorming 1">
 <p>Ik heb letters binnen woorden verwisseld en verschillende classes toegevoegd om de tekst afzonderlijk vorm te geven.</p>

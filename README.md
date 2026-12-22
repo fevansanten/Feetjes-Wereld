@@ -4,6 +4,10 @@
 
 **Sprint 3**
 
+Vakantie
+
+- [22 december | Navigatie verbeteren & derde 3D-kamer](#22-december-2026--sprint-3)
+
 Week 6
 
 - [18 december | Variable Fonts + Voortgang](#18-december-2026--sprint-3)
@@ -86,6 +90,13 @@ Week 1
 <img src="./readme-images/header8.png" width="200" alt="Vaste navigatie in dark mode."><p>Met position: fixed blijft de navigatie zichtbaar tijdens het scrollen. De paarse achtergrond zorgt ervoor dat de navigatie goed leesbaar blijft.</p>
 <img src="./readme-images/header9.png" width="200" alt="Vaste navigatie in light mode.">
 <p>Vervolgens heb ik de navigatie getest in light mode. Dankzij mijn bestaande CSS-variabelen passen de achtergrondkleur en tekstkleur zich automatisch aan.</p>
+
+### Derde kamer
+
+<img src="./readme-images/1kamer3de.png" width="200" alt="Derde 3D-kamer koppelen aan JavaScript.">
+<p>Om de derde 3D-kamer interactief te maken, heb ik mijn bestaande JavaScript uitgebreid met querySelectorAll() en forEach(). Hierdoor reageren zowel de wandelkamer als de YouTube-kamer op muisbewegingen.</p>
+<img src="./readme-images/2kamer3de.png" width="200" alt="Polka Dot toevoegen aan de wanden.">
+<p>Voor de vormgeving van de YouTube-kamer heb ik het Polka Dot-patroon uit de CSS3 Patterns Gallery van Lea Verou toegepast op de wanden. Hiermee krijgt deze kamer een eigen uitstraling.</p>
 
 ## 18 december 2026 | Sprint 3
 

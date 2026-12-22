@@ -19,8 +19,10 @@ const raam = document.querySelector("#wandelraam");
 const popup = document.querySelector("#kamer-popup");
 const sluiten = document.querySelector(".sluiten");
 
-const kamer = popup.querySelector(".kamer");
-const perspectief = popup.querySelector(".perspectief");
+const ruimtes = document.querySelectorAll(
+  /* Selecteert de wandelkamer en YouTube-kamer, zodat dezelfde muisinteractie op beide kamers toegepast kan worden. */
+  "#kamer-popup .perspectief, #youtubekamer",
+);
 
 /* Rekening houden met gebruikers die minder beweging willen */
 const minderBeweging = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -46,28 +48,32 @@ sluiten.addEventListener("click", () => {
  * MARK: Muisbeweging
  **************************/
 
-perspectief.addEventListener("pointermove", (event) => {
-  if (minderBeweging.matches) return;
+ruimtes.forEach((perspectief) => {
+  const kamer = perspectief.querySelector(".kamer");
 
-  /* De positie van de muis binnen het perspectief berekenen */
-  const ruimte = perspectief.getBoundingClientRect();
-  const x = (event.clientX - ruimte.left) / ruimte.width;
-  const y = (event.clientY - ruimte.top) / ruimte.height;
+  perspectief.addEventListener("pointermove", (event) => {
+    if (minderBeweging.matches) return;
 
-  /* De kamer maximaal 20 graden naar iedere kant laten draaien */
-  const rotateY = (x - 0.5) * 40;
-  const rotateX = (0.5 - y) * 40;
+    /* De positie van de muis binnen het perspectief berekenen */
+    const ruimte = perspectief.getBoundingClientRect();
+    const x = (event.clientX - ruimte.left) / ruimte.width;
+    const y = (event.clientY - ruimte.top) / ruimte.height;
 
-  /* De berekende draaiing doorgeven aan de CSS-variabelen */
-  kamer.style.setProperty("--rotate-y", `${rotateY}deg`);
-  kamer.style.setProperty("--rotate-x", `${rotateX}deg`);
-});
+    /* De kamer maximaal 20 graden naar iedere kant laten draaien */
+    const rotateY = (x - 0.5) * 40;
+    const rotateX = (0.5 - y) * 40;
 
-/**************************
- * MARK: Muis verlaat kamer
- **************************/
-/* De kamer terug laten draaien naar de oorspronkelijke positie */
-perspectief.addEventListener("pointerleave", () => {
-  kamer.style.setProperty("--rotate-x", "0deg");
-  kamer.style.setProperty("--rotate-y", "0deg");
+    /* De berekende draaiing doorgeven aan de CSS-variabelen */
+    kamer.style.setProperty("--rotate-y", `${rotateY}deg`);
+    kamer.style.setProperty("--rotate-x", `${rotateX}deg`);
+  });
+
+  /**************************
+   * MARK: Muis verlaat kamer
+   **************************/
+  /* De kamer terug laten draaien naar de oorspronkelijke positie */
+  perspectief.addEventListener("pointerleave", () => {
+    kamer.style.setProperty("--rotate-x", "0deg");
+    kamer.style.setProperty("--rotate-y", "0deg");
+  });
 });

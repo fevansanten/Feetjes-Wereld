@@ -1024,6 +1024,69 @@ main {
 }
 
 /**************************
+* MARK: YouTube-kamer
+**************************/
+
+#youtubekamer {
+  width: min(90vw, 80vh, 400px);
+  aspect-ratio: 1;
+  height: auto;
+  margin: auto;
+  perspective: 300px;
+  perspective-origin: 25% 75%;
+  border: none;
+  padding: 0;
+  overflow: clip;
+  touch-action: none;
+  container-type: inline-size;
+}
+
+#youtubekamer .kamer {
+  --diepte: 50cqw;
+  --rotate-x: 0deg;
+  --rotate-y: 0deg;
+  transform-origin: center;
+  transform: rotateX(var(--rotate-x)) rotateY(var(--rotate-y));
+  transition: transform 0.2s ease-out;
+}
+
+/* Bron: Lea Verou, CSS3 Patterns Gallery, Polka Dot */
+#youtubekamer .achterwand,
+#youtubekamer .linkerwand,
+#youtubekamer .rechterwand {
+  background-color: #001;
+  background-image:
+    radial-gradient(white 15%, transparent 16%),
+    radial-gradient(white 15%, transparent 16%);
+  background-size: 60px 60px;
+  background-position:
+    0 0,
+    30px 30px;
+}
+
+#youtubekamer .achterwand {
+  transform: translateZ(calc(-1 * var(--diepte)));
+}
+
+#youtubekamer .linkerwand {
+  transform: rotateY(90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+#youtubekamer .rechterwand {
+  transform: rotateY(-90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+#youtubekamer .plafond {
+  background-color: lightyellow;
+  transform: rotateX(-90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+#youtubekamer .vloer {
+  background-color: plum;
+  transform: rotateX(90deg) translateZ(calc(-1 * var(--diepte)));
+}
+
+/**************************
 * MARK: Footer
 **************************/
 

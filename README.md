@@ -59,6 +59,34 @@ Week 1
 
 ---
 
+## 22 december 2026 | Sprint 3
+
+### Illustrator icontjes voor de header
+
+<img src="./readme-images/sleutel.png" width="100" alt="Sleutel icon.">
+<img src="./readme-images/koptelefoon.png" width="120" alt="Koptelefoon icon.">
+<img src="./readme-images/schrift.png" width="130" alt="Schrift icon.">
+
+### Header verbeteren
+
+<img src="./readme-images/header1.png" width="200" alt="Sleutel ontwerpen in Illustrator.">
+<p>Om mijn navigatie persoonlijker te maken, ben ik in Illustrator begonnen met het vormgeven van een sleutel als icoon voor de homepage.</p>
+<img src="./readme-images/header2.png" width="200" alt="Navigatie toevoegen aan de footer.">
+<p>In eerste instantie heb ik de navigatie in de footer geplaatst om te experimenteren met de vormgeving.</p>
+<img src="./readme-images/header5.png" width="200" alt="Koptelefoon als navigatie-icoon voor Tijdsgeest.">
+<p>Voor de Tijdsgeest-pagina heb ik gekozen voor een koptelefoon, omdat deze opdracht draait om muziek en typografie.</p>
+<img src="./readme-images/header6.png" width="200" alt="Schrift als navigatie-icoon voor het Learning Log.">
+<p>Het schrift staat symbool voor mijn Learning Log, waarin ik mijn ontwikkeling en ontwerpproces bijhoud.</p>
+<img src="./readme-images/header7.png" width="200" alt="Navigatie verplaatsen naar de header.">
+<p>Door gebruik te maken van display: flex komen de navigatie-iconen netjes naast elkaar te staan.</p> <
+<img src="./readme-images/header3.png" width="200" alt="Navigatie-iconen naast elkaar plaatsen.">
+<p>De iconen verschilden nog behoorlijk in grootte. Daarom heb ik de afmetingen en uitlijning aangepast.</p>
+<img src="./readme-images/header4.png" width="200" alt="Navigatie-iconen uitlijnen en verkleinen.">
+<p>Uiteindelijk heb ik ervoor gekozen om de navigatie van de footer naar de header te verplaatsen, zodat bezoekers direct kunnen zien welke pagina's beschikbaar zijn.</p>
+<img src="./readme-images/header8.png" width="200" alt="Vaste navigatie in dark mode."><p>Met position: fixed blijft de navigatie zichtbaar tijdens het scrollen. De paarse achtergrond zorgt ervoor dat de navigatie goed leesbaar blijft.</p>
+<img src="./readme-images/header9.png" width="200" alt="Vaste navigatie in light mode.">
+<p>Vervolgens heb ik de navigatie getest in light mode. Dankzij mijn bestaande CSS-variabelen passen de achtergrondkleur en tekstkleur zich automatisch aan.</p>
+
 ## 18 december 2026 | Sprint 3
 
 ### SVG kerstkaart maken in VSCodium
@@ -67,7 +95,7 @@ Week 1
 
 ## 17 december 2026 | Sprint 3
 
-### Sogtekst vormgeven
+### Songtekst vormgeven
 
 <img src="./readme-images/songtekstdesignen3.png" width="200" alt="Experiment met tekstvervorming 1">
 <p>Ik heb letters binnen woorden verwisseld en verschillende classes toegevoegd om de tekst afzonderlijk vorm te geven.</p>

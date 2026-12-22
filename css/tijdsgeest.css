@@ -1,0 +1,103 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  src: url("../fonts/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
+}
+/* MARK: items */
+body {
+  font-family: "Seraphs";
+}
+
+.ze {
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+.overlap {
+  letter-spacing: -0.1em;
+}
+
+.omhoog {
+  display: inline-block;
+  transform: translateY(-0.2em) rotate(-2deg);
+}
+
+.omlaag {
+  display: inline-block;
+  transform: translateY(0.2em) rotate(2deg);
+}
+
+.dubbel {
+  text-shadow: 1px 2px currentColor;
+}
+
+.links {
+  display: inline-block;
+  transform: translateY(-0.15em);
+}
+
+.rechts {
+  display: inline-block;
+  transform: translateY(0.15em);
+}
+
+.uitrekken {
+  text-shadow: 1px 2px currentColor;
+}
+
+.samendrukken {
+  text-shadow: -1px -2px currentColor;
+}
+
+.naarlinks {
+  display: inline-block;
+  transform: translateX(-0.3em);
+}
+
+.naarrechts {
+  display: inline-block;
+  transform: translateX(0.3em);
+}
+
+.wazig {
+  text-shadow: 1px 2px currentColor;
+}
+
+.spiegelen {
+  display: inline-block;
+  transform: translateY(-0.15em);
+}
+
+.omkeren {
+  display: inline-block;
+  transform: translateY(0.15em);
+}
+
+.vervagen {
+  text-shadow: -1px 2px currentColor;
+}
+
+.draaien {
+  display: inline-block;
+  transform: translateY(-0.15em);
+  text-shadow: 1px 2px currentColor;
+}
+
+.spacing {
+  letter-spacing: 0.15em;
+}
+
+/* MARK: Tekstindeling */
+
+main {
+  max-width: 40em;
+  margin: 5em auto;
+  padding: 0 2em;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+body {
+  display: flex;
+}

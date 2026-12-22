@@ -208,6 +208,11 @@ p {
 }
 
 .theme {
+  position: fixed;
+  top: 1em;
+  right: 1em;
+  z-index: 100;
+
   display: flex;
   width: fit-content;
   margin-left: auto; /* Schuift de container naar rechts */
@@ -265,9 +270,16 @@ header {
 }
 
 .hoofdnavigatie {
-  position: absolute;
+  position: fixed;
   top: 1em;
   left: 1em;
+  z-index: 100;
+}
+
+.hoofdnavigatie,
+.theme {
+  background-color: var(--background);
+  border-radius: 0.5em;
 }
 
 .hoofdnavigatie ul {
@@ -294,6 +306,7 @@ header {
 .hoofdnavigatie a:hover {
   background-color: var(--text);
   color: var(--background);
+  border-radius: 0.5em;
 }
 
 .hoofdnavigatie img {

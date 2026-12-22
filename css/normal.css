@@ -287,6 +287,7 @@ header {
   gap: clamp(0.3em, 2vw, 1.5em);
   padding: 0;
   margin: 0;
+  border-radius: 0.5em;
 }
 
 .hoofdnavigatie a {
@@ -832,6 +833,7 @@ main {
   width: 100%;
   height: 100%;
   position: relative;
+  -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
   transform-origin: center center 200px;
   transform: rotateY(0deg);
@@ -900,9 +902,12 @@ main {
   width: 100%;
   aspect-ratio: 1;
   container-type: inline-size;
+
+  -webkit-perspective: 700px; /* Biedt ondersteuning voor oudere WebKit-versies. */
   perspective: 700px;
   perspective-origin: center;
-  overflow: hidden;
+  overflow: clip;
+  touch-action: none;
 }
 
 /**************************
@@ -917,6 +922,7 @@ main {
   position: relative;
   width: 100%;
   height: 100%;
+  -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
   transform: translate3d(var(--camera-x), var(--camera-y), var(--camera-z))
     rotateY(var(--camera-rotate));
@@ -934,6 +940,12 @@ main {
   transform-origin: center;
   transform: rotateX(var(--rotate-x)) rotateY(var(--rotate-y));
   transition: transform 0.2s ease-out;
+
+  @supports (width: 1cqw) {
+    #kamer-popup .kamer {
+      --diepte: 50cqw;
+    }
+  }
 }
 
 #kamer-popup .achterwand {
